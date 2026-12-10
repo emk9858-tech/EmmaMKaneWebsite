@@ -77,6 +77,27 @@
     "text": "View the Presentation\nOpen the presentation PDF"
   },
   {
+    "objectID": "projects/ED_POLICY_ANALYZER/index.html",
+    "href": "projects/ED_POLICY_ANALYZER/index.html",
+    "title": "Education Policy Analyzer Tool: Analyzing the Impact of Policy Changes using a Weighted Decision Model.",
+    "section": "",
+    "text": "The purpose of this function is to analyze hypothetical educational policy proposals using a weighted decision model. The function calculates a weighted composite score for each policy proposal based on measures of cost, student reach, equity impact, effectiveness, and public support. Moreover, the function also genreates visualizations to compare the policies based on policy indicators.\nUsers may select different evaluation modes that place greater emphasis on specific criteria, allow- ing policy alternatives to be compared under different decision-making frameworks. Weights are assigned to particular The results are used to rank policies and visualize the relationship between cost and overall policy impact.\nWe have four hypothetical policy proposals: 1. Reading Intervention 2. Universal Pre-K 3. School Voucher Program 4. Teacher Salary Increase\nWhen evaluating each policy’s impact, we are looking at effectiveness, equity, and cost- effectiveness with a weighted decision model assigned to each scope.\nSelected indicators based on the weighted decision model include:\nEffectiveness – Measures the extent to which a policy achieves its intended goals and produces desired outcomes. Cost – Measures the financial resources required to implement and maintain a policy. Equity – Measures how much access is given to the diverse student populations Overall – Explains the overall measure of the policy’s impact and value\n\nFull Project Description Write up\nOpen the presentation PDF\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "publication/index.html",
+    "href": "publication/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "A selection of my publications."
+  },
+  {
+    "objectID": "publication/index.html#section",
+    "href": "publication/index.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\nMitchiner, J., Lattimer, T., Zheng, G., Kane, E., Majeri, G., Whetsel, C., Contreras, J., Mckee, M., & Hauser, P. (2026). “We Don’t Have Access to the Village”: Barriers and Facilitators to Optimal Parenting Experiences Among Deaf Parents. European Journal of Investigation in Health, Psychology and Education, 16 (7), 106. https://doi.org/10.3390/ejihpe16070106. NTID Research Center on Culture and Language, Rochester Institute of Technology\nView the publication"
+  },
+  {
     "objectID": "projects/EHDI-project/index.html",
     "href": "projects/EHDI-project/index.html",
     "title": "Early Hearing Detection and Intervention Program Policy Analysis: Expanding Beyond the Medical Perspective",
@@ -119,25 +140,11 @@
     "text": "View the Presentation\nOpen the presentation PDF"
   },
   {
-    "objectID": "publication/index.html",
-    "href": "publication/index.html",
-    "title": "Publications",
-    "section": "",
-    "text": "A selection of my publications."
-  },
-  {
-    "objectID": "publication/index.html#section",
-    "href": "publication/index.html#section",
-    "title": "Publications",
-    "section": "2026",
-    "text": "2026\nMitchiner, J., Lattimer, T., Zheng, G., Kane, E., Majeri, G., Whetsel, C., Contreras, J., Mckee, M., & Hauser, P. (2026). “We Don’t Have Access to the Village”: Barriers and Facilitators to Optimal Parenting Experiences Among Deaf Parents. European Journal of Investigation in Health, Psychology and Education, 16 (7), 106. https://doi.org/10.3390/ejihpe16070106. NTID Research Center on Culture and Language, Rochester Institute of Technology\nView the publication"
-  },
-  {
     "objectID": "projects/index.html",
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nEarly Hearing Detection and Intervention Program Policy Analysis: Expanding Beyond the Medical Perspective\n\n\nThis project was completed in fulfillment of the requirements of my undergraduate degree as a member of the RIT Honors Program. The project was completed under the…\n\n\n\nApr 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nJack’s General Store: Developing a Inventory Mangement System\n\n\nThis project was completed in fulfillment of the requirements of my undergraduate degree as a member of the RIT Honors Program. The project was completed under the…\n\n\n\nApr 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Policy Changes using a Weighted Decision Model.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEarly Hearing Detection and Intervention Program Policy Analysis: Expanding Beyond the Medical Perspective\n\n\nThis project was completed in fulfillment of the requirements of my undergraduate degree as a member of the RIT Honors Program. The project was completed under the…\n\n\n\nApr 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nJack’s General Store: Developing a Inventory Mangement System\n\n\nThis project was completed in fulfillment of the requirements of my undergraduate degree as a member of the RIT Honors Program. The project was completed under the…\n\n\n\nApr 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "about/index.html",
@@ -158,7 +165,7 @@
     "href": "about/index.html#lately",
     "title": "Emma M. Kane",
     "section": "Lately …",
-    "text": "Lately …\n\n\nProjects\n\n\n\n\n\n\n\n\n\n\nEarly Hearing Detection and Intervention Program Policy Analysis: Expanding Beyond the Medical Perspective\n\n\n\n\n\nNo matching items\n\nSee all →\n\n\nPublications\nSee all →"
+    "text": "Lately …\n\n\nProjects\n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Policy Changes using a Weighted Decision Model.\n\n\n\n\n\nNo matching items\n\nSee all →\n\n\nPublications\nSee all →"
   },
   {
     "objectID": "service/index.html",
