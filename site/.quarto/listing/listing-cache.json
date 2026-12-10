@@ -1,0 +1,10 @@
+{
+  "listingMap": {
+    "projects/index.qmd": [
+      "*/index.qmd"
+    ],
+    "about/index.qmd": [
+      "../projects/*/index.qmd"
+    ]
+  }
+}
