@@ -44,6 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-8afbc7c615980615481ff0ce17ca3d58.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -169,7 +172,46 @@ ul.task-list li input[type="checkbox"] {
 <p>We have four hypothetical policy proposals: 1. Reading Intervention 2. Universal Pre-K 3. School Voucher Program 4. Teacher Salary Increase</p>
 <p>When evaluating each policy’s impact, we are looking at effectiveness, equity, and cost- effectiveness with a weighted decision model assigned to each scope.</p>
 <p>Selected indicators based on the weighted decision model include:</p>
-<p>Effectiveness – Measures the extent to which a policy achieves its intended goals and produces desired outcomes. Cost – Measures the financial resources required to implement and maintain a policy. Equity – Measures how much access is given to the diverse student populations Overall – Explains the overall measure of the policy’s impact and value</p>
+<section id="effectiveness" class="level3">
+<h3 class="anchored" data-anchor-id="effectiveness">Effectiveness</h3>
+<p>Measures the extent to which a policy achieves its intended goals and produces desired outcomes.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="files/effectiveness.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Effectiveness impact scores for each policy proposal"><img src="files/effectiveness.png" class="img-fluid figure-img" width="700" alt="Effectiveness impact scores for each policy proposal"></a></p>
+<figcaption>Effectiveness impact scores for each policy proposal</figcaption>
+</figure>
+</div>
+</section>
+<section id="cost" class="level3">
+<h3 class="anchored" data-anchor-id="cost">Cost</h3>
+<p>Measures the financial resources required to implement and maintain a policy.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="files/cost_efficiency.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Cost efficiency scores for each policy proposal"><img src="files/cost_efficiency.png" class="img-fluid figure-img" width="700" alt="Cost efficiency scores for each policy proposal"></a></p>
+<figcaption>Cost efficiency scores for each policy proposal</figcaption>
+</figure>
+</div>
+</section>
+<section id="equity" class="level3">
+<h3 class="anchored" data-anchor-id="equity">Equity</h3>
+<p>Measures how much access is given to diverse student populations.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="files/equity.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Equity impact scores for each policy proposal"><img src="files/equity.png" class="img-fluid figure-img" width="700" alt="Equity impact scores for each policy proposal"></a></p>
+<figcaption>Equity impact scores for each policy proposal</figcaption>
+</figure>
+</div>
+</section>
+<section id="overall" class="level3">
+<h3 class="anchored" data-anchor-id="overall">Overall</h3>
+<p>Explains the overall measure of the policy’s impact and value.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="files/overall.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Overall policy impact scores for each proposal"><img src="files/overall.png" class="img-fluid figure-img" width="700" alt="Overall policy impact scores for each proposal"></a></p>
+<figcaption>Overall policy impact scores for each proposal</figcaption>
+</figure>
+</div>
+</section>
 <section id="full-project-description-write-up" class="level2">
 <h2 class="anchored" data-anchor-id="full-project-description-write-up">Full Project Description Write up</h2>
 <p><a href="files/ed_policy_description.pdf">Open the presentation PDF</a></p>
@@ -594,6 +636,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

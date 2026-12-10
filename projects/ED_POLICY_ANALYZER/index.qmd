@@ -25,15 +25,29 @@ effectiveness with a weighted decision model assigned to each scope.
 
 Selected indicators based on the weighted decision model include: 
 
-Effectiveness
-– Measures the extent to which a policy achieves its intended goals and produces desired
-outcomes.
-Cost
-– Measures the financial resources required to implement and maintain a policy.
-Equity
-– Measures how much access is given to the diverse student populations
-Overall
-– Explains the overall measure of the policy’s impact and value 
+### Effectiveness
+
+Measures the extent to which a policy achieves its intended goals and produces desired outcomes.
+
+![Effectiveness impact scores for each policy proposal](files/effectiveness.png){width=700}
+
+### Cost
+
+Measures the financial resources required to implement and maintain a policy.
+
+![Cost efficiency scores for each policy proposal](files/cost_efficiency.png){width=700}
+
+### Equity
+
+Measures how much access is given to diverse student populations.
+
+![Equity impact scores for each policy proposal](files/equity.png){width=700}
+
+### Overall
+
+Explains the overall measure of the policy’s impact and value.
+
+![Overall policy impact scores for each proposal](files/overall.png){width=700}
 
 ## Full Project Description Write up 
 
