@@ -1,0 +1,37 @@
+---
+title: "Emma Kane"
+pagetitle: "Emma Kane"
+subtitle: "Education Research Analyst"
+image: assets/images/headshot_profile.jpg
+image-alt: "Headshot of a smiling woman with a beige complexion, dark eyes, and dark long straight hair parted to both sides"
+
+about:
+  template: solana
+  image-width: 26em
+  id: hero-heading
+  links:
+    - icon: github
+      aria-label: GitHub
+      href: https://github.com/emk9858-tech/EmmaMKaneWebsite
+    - icon: linkedin
+      aria-label: LinkedIn
+      href: https://linkedin.com/in/emmamkane
+page-layout: full
+
+execute: 
+  freeze: false
+  echo: false
+  warning: false
+
+---
+
+<br><br>
+
+
+::: {#hero-heading}
+
+I am a Deaf researcher with a passion to use public policy to improve access to oppportuities for Deaf and Hard of Hearing students in K-12 education. My **research intrests** focus on leveraging data to improve educational outcomes for Deaf and Hard of Hearing students, particularly during transition points across the K-12 pipeline through decision-making processes.
+
+:::
+<!-- hero-heading -->
+

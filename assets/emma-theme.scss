@@ -1,0 +1,367 @@
+/*-- scss:defaults --*/
+
+// ============================================
+// Emma Kane Portfolio Theme
+// Dusty Rose + Navy
+// Accessible | Professional | WCAG-Friendly
+// ============================================
+
+$primary: #B24C7C;
+$primary-dark: #8F3B63;
+$primary-light: #E8CBD8;
+
+$secondary: #23395D;
+$secondary-dark: #17253D;
+$secondary-light: #AAB7CC;
+
+$accent: #E28B2D;
+$accent-dark: #B56715;
+$accent-light: #F6E8D4;
+
+// ============================================
+// Page Colors
+// ============================================
+
+$body-bg: #FFFFFF;
+$body-color: #000000;
+
+$navbar-bg: #FFFFFF;
+$navbar-fg: $secondary;
+
+$link-color: $secondary;
+$link-hover-color: $primary;
+
+$border-color: #E5E7EB;
+
+$card-bg: #FFFFFF;
+
+$code-bg: #F8F5F7;
+$code-color: $primary-dark;
+
+// ============================================
+// Typography
+// ============================================
+
+$font-family-sans-serif:
+  "Aptos",
+  "Inter",
+  "Segoe UI",
+  sans-serif;
+
+$headings-color: $secondary;
+
+
+/*-- scss:rules --*/
+
+// ============================================
+// Body
+// ============================================
+
+body {
+  background-color: $body-bg;
+  color: $body-color;
+  line-height: 1.7;
+}
+
+// ============================================
+// Hero Section
+// ============================================
+
+#hero-heading {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#hero-heading h1 {
+  color: $primary;
+}
+
+#hero-heading p {
+  font-size: 1.2rem;
+  color: #032350;
+  line-height: 1.8;
+}
+
+// ============================================
+// Navigation
+// ============================================
+
+.navbar {
+  background-color: $navbar-bg;
+  border-bottom: 1px solid $border-color;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: $secondary;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: $primary;
+}
+
+// ============================================
+// Title Banner
+// ============================================
+
+.quarto-title-banner {
+  background-color: #FFFFFF;
+  color: $body-color;
+  border-bottom: 1px solid $border-color;
+}
+
+// ============================================
+// Links
+// ============================================
+
+a {
+  color: $link-color;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s ease;
+}
+
+a:hover,
+a:focus {
+  color: $link-hover-color;
+  text-decoration-thickness: 3px;
+}
+
+// ============================================
+// Accessibility
+// ============================================
+
+a:focus,
+button:focus,
+.nav-link:focus,
+input:focus,
+textarea:focus {
+  outline: 3px solid $accent;
+  outline-offset: 3px;
+}
+
+// ============================================
+// Sidebar
+// ============================================
+
+.sidebar {
+  background-color: #FFFFFF;
+}
+
+.sidebar-item.active,
+.toc-active {
+  color: $primary;
+  font-weight: 700;
+}
+
+// ============================================
+// TOC
+// ============================================
+
+#TOC {
+  font-size: 0.95rem;
+  padding-left: 1rem;
+  border-left: 3px solid $primary-light;
+}
+
+#TOC a:hover {
+  color: $primary;
+}
+
+// ============================================
+// Headings
+// ============================================
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: $secondary;
+  font-weight: 700;
+}
+
+h1 {
+  color: $primary;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-top: 2.5rem;
+  border-bottom: 2px solid $primary-light;
+  padding-bottom: 0.4rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+// ============================================
+// Cards
+// ============================================
+
+.card {
+  background-color: $card-bg;
+  border: 1px solid $border-color;
+  border-top: 4px solid $primary;
+  border-radius: 14px;
+
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 12px 28px rgba(
+      0,
+      0,
+      0,
+      0.08
+    );
+}
+
+// ============================================
+// Publication & Project Cards
+// ============================================
+
+.listing-card {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+// ============================================
+// Callouts
+// ============================================
+
+.callout {
+  border-radius: 12px;
+  border-width: 1px;
+}
+
+.callout-note {
+  border-left: 4px solid $primary;
+}
+
+.callout-tip {
+  border-left: 4px solid $secondary;
+}
+
+.callout-warning {
+  border-left: 4px solid #D97706;
+}
+
+.callout-important {
+  border-left: 4px solid #DC2626;
+}
+
+// ============================================
+// Tables
+// ============================================
+
+.table {
+  border-color: $border-color;
+}
+
+.table thead {
+  background-color: #F9F4F7;
+}
+
+// ============================================
+// Code
+// ============================================
+
+code {
+  color: $code-color;
+  background-color: $code-bg;
+  border-radius: 4px;
+  padding: 0.15rem 0.3rem;
+}
+
+pre {
+  background-color: $code-bg;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+// ============================================
+// Buttons
+// ============================================
+
+.btn-primary {
+  background-color: $primary;
+  border-color: $primary;
+}
+
+.btn-primary:hover {
+  background-color: $primary-dark;
+  border-color: $primary-dark;
+}
+
+.btn-outline-primary {
+  color: $primary;
+  border-color: $primary;
+}
+
+.btn-outline-primary:hover {
+  background-color: $primary;
+  color: white;
+}
+
+// ============================================
+// Footer
+// ============================================
+
+.footer,
+.nav-footer {
+  border-top: 1px solid $border-color;
+  background-color: #FFFFFF;
+}
+
+// ============================================
+// Images
+// ============================================
+
+img {
+  border-radius: 12px;
+}
+
+// ============================================
+// Blockquotes
+// ============================================
+
+blockquote {
+  border-left: 4px solid $primary;
+  background-color: #F9F4F7;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+// ============================================
+// Horizontal Rules
+// ============================================
+
+hr {
+  border-top: 1px solid $border-color;
+}
+
+// ============================================
+// Selection Color
+// ============================================
+
+::selection {
+  background: $primary-light;
+  color: $secondary-dark;
+}
