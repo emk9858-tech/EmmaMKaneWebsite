@@ -37,4 +37,4 @@ Overall
 
 ## Full Project Description Write up 
 
-[Open the presentation PDF](ed_policy_description.pdf)
+[Open the presentation PDF](files/ed_policy_description.pdf)
