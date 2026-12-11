@@ -1,0 +1,26 @@
+---
+title: "Text Analysis: CNN vs Wolf of Wall Street."
+date: 2026-12
+image: /projects/ED_POLICY_ANALYZER/files/word_cloud.png
+categories: [Text Analysis, R Programming]
+--- 
+
+This group project focuses on analyzing the text of two different accounts on X, formerly known as Twitter; the scope of this analysis to compare the tweet sentiment and content of CNN and the Wolf of Wall Street. Methods include natural language processing (NLP) techinques, sentiment analysis, and topic modeling to identify key themes and differences in the communication styles of the two accounts. 
+
+Methods utilized in this analysis include: 
+  - Latent Dirichlet Allocation (LDA) 
+  - Sentiment Analysis using the AFINN lexicon 
+  - Text Preprocessing and Cleaning was done on RStudio 
+  - All visualizations were produced using Tableau  
+
+My role in this project was to conduct the sentiment anlaysis and topic modeling, including data preprocessing and cleaning.
+
+Significant themes and differences in the communication styles of the two accounts were identified through the analysis. 
+
+ - Using LDA, we identified the top frequently used words; these were clustered into four groups for both accounts.  
+
+ ![LDA Results Summarized into a Table](files/LDA_summary_table.png){width=600} 
+
+When comparing both accounts' word choices, CNN focused more on sharing current events updates and politicial events, including the President Trump, which has been classifed as a positive word when analyzing the sentiment of the tweets. In contrast, the Wolf of Wall Street account focused more on financial and business-related topics, including stock market updates and investment advice.  
+ ss
+![Word Cloud of Both Accounts, organized by sentiment](files/word_cloud.png){width=600}
