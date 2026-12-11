@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Projects – Emma Kane</title>
+<title>Emma M. Kane – Emma Kane</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -39,7 +39,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -75,20 +74,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-project .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-subtitle','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-project'] = new List('listing-project', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -101,6 +100,7 @@ ul.task-list li input[type="checkbox"] {
     }
   })
   </script>
+<link rel="stylesheet" href="../assets/about.css">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -132,12 +132,10 @@ window.Quarto = {
 };
 </script>
 
-<meta name="twitter:title" content="Projects – Emma Kane">
-<meta name="twitter:description" content="Education Research Analyst. Passionate about using data to improve educational outcomes for Deaf and Hard of Hearing">
-<meta name="twitter:image" content="https://emmamariannekane.com/projects/ED_POLICY_ANALYZER/files/overall.png">
+<meta name="twitter:title" content="Emma M. Kane – Emma Kane">
+<meta name="twitter:description" content="Education Research Analyst">
+<meta name="twitter:image" content="https://emmamariannekane.com/assets/images/headshot_profile.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image-height" content="1594">
-<meta name="twitter:image-width" content="1208">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -158,11 +156,11 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../about/index.html"> 
+    <a class="nav-link active" href="../about/index.html" aria-current="page"> 
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="../projects/index.html" aria-current="page"> 
+    <a class="nav-link" href="../projects/index.html"> 
 <span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
@@ -189,77 +187,119 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RWR1Y2F0aW9u">Education <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHVibGljJTIwUG9saWN5">Public Policy <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UiUyMFByb2dyYW1taW5n">R Programming <span class="quarto-category-count">(1)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
+
+
+
+<div class="quarto-about-trestles column-page">
+  <div class="about-entity">
+    <img src="../assets/images/headshot_profile.jpg" class="about-image
+  rounded " style="width: 14em;">
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Projects</h1>
+<h1 class="title">Emma M. Kane</h1>
+<p class="subtitle lead">Education Research Analyst</p>
 </div>
-
-
-
-<div class="quarto-title-meta column-page-left">
-
-    
-  
-    
+<div class="quarto-title-meta column-page">
   </div>
-  
-
-
 </header>
-
-
-<p>A selection of my research, data, and community projects.</p>
-
-
-
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
-<div class="listing-actions-group">
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
+    <div class="about-links">
+  <a href="https://linkedin.com/in/emmamkane" class="about-link" rel="" target="">
+    <i class="bi bi-linkedin"></i>
+     <span class="about-link-text"></span>
+  </a>
+  <a href="https://github.com/emk9858-tech" class="about-link" rel="" target="">
+    <i class="bi bi-github"></i>
+     <span class="about-link-text"></span>
+  </a>
+  <a href="https://orcid.org/0000-0003-1709-1394" class="about-link" rel="" target="">
+     <span class="about-link-text">ORCID</span>
+  </a>
 </div>
-<div class="list grid quarto-listing-cols-3">
+  </div>
+  <div class="about-contents"><div id="hero-heading">
+<div class="h1">
+Hey, I’m happy you’re here
+</div>
+<p>Thanks for stopping by!</p>
+<p>I work as a research assistant at the <a href="https://www.rit.edu/ntid/ccl">NTID Research Center on Culture and Language</a> at the Rochester Institute of Technology. My research intrests inlcude utilizing data to improve educational outcomes for Deaf and Hard of Hearing students.</p>
+<p>My current project with the NTID Research Center on Culture and Language aims to develop standardized assestment tools in American Sign Language to evaulate and screen for Alzheimer’s disease and dementia in Deaf and Hard of Hearing Older Adults. Learn more about our work <a href="https://pubmed.ncbi.nlm.nih.gov/41642783/">here</a>.</p>
+<p>Connect with me on <a href="https://linkedin.com/in/emmamkane">LinkedIn</a>.</p>
+</div></div>
+</div>
+
+<section id="about-me" class="level2">
+<h2 data-anchor-id="about-me">About me</h2>
+<div class="grid">
+<div id="about-me-1" class="g-col-6">
+<p><strong>Research Interests</strong></p>
+<ul>
+<li>Deaf and Hard of Hearing Education</li>
+<li>Educational Outcomes</li>
+<li>Educational Policy</li>
+<li>Data-Driven Decision Making<br>
+</li>
+<li>K-12 Pipeline</li>
+</ul>
+</div>
+<div id="about-me-2" class="g-col-6">
+<p><strong>Education</strong></p>
+<ul>
+<li>B.S. in Public Policy, Rochester Institute of Technology, 2026</li>
+<li>M.B.A in Data Analytics and Management, Rochester Institute of Technology, 2027</li>
+</ul>
+</div>
+</div>
+<!-- end grid -->
+<p><strong>Featured Research Projects</strong></p>
+<ul>
+<li><p><strong>Language and Cognition (LAC) Project (2024-Present)</strong> Create and validate neuropsychological assessment tools in American Sign Language to screen for dementia and Alzheimer’s disease for Deaf and Hard of Hearing older adults.</p></li>
+<li><p><strong>Access to Research Support for Deaf and Hard of Hearing Students (2026)</strong> Evaluate the accessibility of research-related reosurces and support for Deaf and Hard of Hearing students at the Rochester Institute of Technology.</p></li>
+<li><p><strong>Reproductive Health Experiences of Deaf and Hard of Hearing Individuals (2023-2026)</strong> Evaluate the reproductive health experiences of Deaf and Hard of Hearing individuals and provide recommendations to improve access to reproductive health care and education for Deaf and Hard of Hearing individuals.</p></li>
+</ul>
+</section>
+<section id="lately" class="level2">
+<h2 data-anchor-id="lately">Lately …</h2>
+<div class="grid">
+<section id="projects" class="level4 g-col-6">
+<h4 data-anchor-id="projects">Projects</h4>
+<div id="listing-project" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-1">
 <div class="g-col-1" data-index="0" data-categories="RWR1Y2F0aW9uJTJDUiUyMFByb2dyYW1taW5nJTJDUHVibGljJTIwUG9saWN5" data-listing-date-sort="1796101200000" data-listing-file-modified-sort="1796958055444" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="219">
 <a href="../projects/ED_POLICY_ANALYZER/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../projects/ED_POLICY_ANALYZER/files/overall.png" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="../projects/ED_POLICY_ANALYZER/files/overall.png" class="thumbnail-image card-img" style="height: 200;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.
 </h5>
-<div class="card-text listing-description delink">
-<!-- desc(5A0113B34292)[max=175]:projects/ED_POLICY_ANALYZER/index.html -->
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Dec 1, 2026
-</div>
-</div>
 </div>
 </div></a>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+</div>
+<p><a href="../projects" class="about-links subtitle">See all →</a></p>
+</section>
+<section id="publications" class="level4 g-col-6">
+<h4 data-anchor-id="publications">Publications</h4>
+<p><a href="../publication/index.html" class="about-links subtitle">See all →</a></p>
+</section>
+</div>
+
+
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
