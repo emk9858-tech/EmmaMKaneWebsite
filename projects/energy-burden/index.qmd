@@ -2,9 +2,10 @@
 title: "Energy Burden in Monroe County, NY"
 date: "2026-12"
 image: /projects/energy-burden/index_files/figure-html/fig-energy-burden-1.png
-description: "An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset. The R script for processing the data can be found [here](https://github.com/emk9858-tech/energy-burden)."
+description: "An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset. The R script of processing the data set can be found [here](https://github.com/emk9858-tech/energy-burden)." 
+." 
 categories:
-  - Energy
+  - Public Policy
   - Data Analysis
   - R Programming
 execute:
