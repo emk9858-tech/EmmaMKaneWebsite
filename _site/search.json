@@ -39,7 +39,14 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nText Analysis: CNN vs Wolf of Wall Street.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "projects/text-analysis/index.html",
+    "href": "projects/text-analysis/index.html",
+    "title": "Text Analysis: CNN vs Wolf of Wall Street.",
+    "section": "",
+    "text": "This group project focuses on analyzing the text of two different accounts on X, formerly known as Twitter; the scope of this analysis to compare the tweet sentiment and content of CNN and the Wolf of Wall Street. Methods include natural language processing (NLP) techinques, sentiment analysis, and topic modeling to identify key themes and differences in the communication styles of the two accounts.\nMethods utilized in this analysis include: - Latent Dirichlet Allocation (LDA) - Sentiment Analysis using the AFINN lexicon - Text Preprocessing and Cleaning was done on RStudio - All visualizations were produced using Tableau\nMy role in this project was to conduct the sentiment anlaysis and topic modeling, including data preprocessing and cleaning.\nSignificant themes and differences in the communication styles of the two accounts were identified through the analysis.\n\nUsing LDA, we identified the top frequently used words; these were clustered into four groups for both accounts.\n\n\n\n\nLDA Results Summarized into a Table\n\n\nWhen comparing both accounts’ word choices, CNN focused more on sharing current events updates and politicial events, including the President Trump, which has been classifed as a positive word when analyzing the sentiment of the tweets. In contrast, the Wolf of Wall Street account focused more on financial and business-related topics, including stock market updates and investment advice.\nss \n\n\n\n Back to top"
   },
   {
     "objectID": "publication/index.html",
@@ -68,6 +75,13 @@
     "title": "Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.",
     "section": "Full Project Description Write up",
     "text": "Full Project Description Write up\nOpen the presentation PDF"
+  },
+  {
+    "objectID": "projects/ED_POLICY_ANALYZER/index.html#source-code",
+    "href": "projects/ED_POLICY_ANALYZER/index.html#source-code",
+    "title": "Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.",
+    "section": "Source Code",
+    "text": "Source Code\nView the project repository on GitHub"
   },
   {
     "objectID": "about/index.html",
@@ -110,12 +124,5 @@
     "title": "Service",
     "section": "Community Involvement",
     "text": "Community Involvement\n\nFounding Executive Board Member, RIT/NTID Deaf Business Council — 2026-Present\nCurrently serving as a founding executive board member of the RIT/NTID Deaf Business Council, a student organization that aims to provide a safe and inclusive space for RIT/NTID Deaf and Hard of Hearing students who are interested in business. This organization aims to provide networking opportunities, programming, and events to support the professional development of Deaf and Hard of Hearing students who are interested in Business at RIT.\nExecutive Board Member, RIT/NTID Cross-Registered Student Advisory Board — 2024-2026\nServed in different roles for the RIT/NTID Cross-Registered Student Advisory Board, serving all Deaf and Hard of Hearing students enrolled in Bachleor’s and Master’s programs at RIT who recieve services from NTID. The advisory board is reponsible for creating a saafe and inclusive space for all DHH students to voice their concerns and provide feedback about their student experience at RIT. The board also provides events and programming to support the DHH student community at RIT.\nCross-Registered Senator, RIT Student Government - 2024-2025 Elected to serve as the Cross-Registered Senator for all Deaf and Hard of Hearing students enrolled in Bachleor’s and Master’s programs at RIT who recieve services from NTID. The senator is responsible for representing the student voice of the DHH student community at the Student Govenment meetings and commitees, advocating for the needs of the DHH student community, and providing feedback to RIT SG on how to improve the student experience for DHH students at RIT."
-  },
-  {
-    "objectID": "projects/ED_POLICY_ANALYZER/index.html#source-code",
-    "href": "projects/ED_POLICY_ANALYZER/index.html#source-code",
-    "title": "Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.",
-    "section": "Source Code",
-    "text": "Source Code\nView the project repository on GitHub"
   }
 ]

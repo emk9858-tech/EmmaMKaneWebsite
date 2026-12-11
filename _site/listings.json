@@ -2,13 +2,15 @@
   {
     "listing": "/projects/index.html",
     "items": [
-      "/projects/ED_POLICY_ANALYZER/index.html"
+      "/projects/ED_POLICY_ANALYZER/index.html",
+      "/projects/text-analysis/index.html"
     ]
   },
   {
     "listing": "/about/index.html",
     "items": [
-      "/projects/ED_POLICY_ANALYZER/index.html"
+      "/projects/ED_POLICY_ANALYZER/index.html",
+      "/projects/text-analysis/index.html"
     ]
   }
 ]
