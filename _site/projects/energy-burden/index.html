@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2026-12-01">
-<meta name="description" content="An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset. The R script for processing the dataset can be found here.">
+<meta name="description" content="An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.">
 
 <title>Energy Burden in Monroe County, NY – Emma Kane</title>
 <style>
@@ -107,7 +107,7 @@ window.Quarto = {
 </script>
 
 <meta name="twitter:title" content="Energy Burden in Monroe County, NY – Emma Kane">
-<meta name="twitter:description" content="An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset. The R script for processing the dataset can be found here.">
+<meta name="twitter:description" content="An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.">
 <meta name="twitter:image" content="https://emmamariannekane.com/projects/energy-burden/index_files/figure-html/fig-energy-burden-1.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image-height" content="960">
@@ -179,7 +179,7 @@ window.Quarto = {
 
 <div>
   <div class="description">
-    An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset. The R script for processing the dataset can be found <a href="https://github.com/emk9858-tech/energy-burden">here</a>.
+    An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.
   </div>
 </div>
 
@@ -202,20 +202,26 @@ window.Quarto = {
 </header>
 
 
+<section id="project-overview" class="level2">
+<h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
+<ul>
+<li>Requirements: Perform three types of statistical analyses to examine the relationship between energy burden and housing, demographic, and educational characteristics across census tracts in Monroe County, New York.<br>
+</li>
+<li>This project was conducted as part of the Applied Statistics (STAT 614) course at Rochester Institute of Technology. The R script for processing the dataset can be found <a href="https://github.com/emk9858-tech/energy-burden">here</a>.</li>
+</ul>
+</section>
 <section id="data-preparation" class="level2">
 <h2 class="anchored" data-anchor-id="data-preparation">Data Preparation</h2>
 <ol type="1">
 <li>Data Source</li>
 </ol>
-<p>For the statistical analyses required for the project fulfillment, data was retrieved from the Better Building’s Clean Energy for Low Income Communities Accelerator’s Low-Income Energy Affordability Data (LEAD) Tool’s 2022 data release.</p>
-<p>The LEAD data set provides housing and energy characteristics for the low-and moderate- income communities: income, energy expenditures, fuel type, housing type, and population demographics and educational attainment.</p>
+<p>Data was retrieved from the Better Building’s Clean Energy for Low Income Communities Accelerator’s Low-Income Energy Affordability Data (LEAD) Tool’s 2022 data release. The LEAD data set provides housing and energy characteristics for the low-and moderate- income communities: income, energy expenditures, fuel type, housing type, and population demographics and educational attainment.</p>
 <ol start="2" type="1">
-<li><p>Link</p>
-<p>Data file is also attached to the project submission for reference in case of any difficulty of looking for the data set online.</p>
+<li>Link
 <ul>
 <li>https://data.openei.org/submissions/6219</li>
 </ul></li>
-<li><p>Data Cleaning</p></li>
+<li>Data Cleaning</li>
 </ol>
 <p>The LEAD dataset was imported into R and filtered to all census tracts within Monroe County, New York. Variables related to this analysis were preserved: demographic characteristics, Bachelor’s degree attainment, tenure, building type, building age, estimated household income, and energy expenditures. All population proportion percentages for race and Bachelor’s degree attainment were calculated. Building types and age were re-classified to broader categories for descriptive statistics. With the estimated household income and energy expenditures variables, energy burden was computed as the ratio of annual energy costs to annual household income multiplied by 100. Census tracts with missing or invalid household income (less than $5,000) and missing energy burden values were excluded from the analysis. A total of 1,444 observations were removed, resulting in a final analytic sample of 1,175 census tracts. A separate documentation is provided for understanding the data cleaning and preparation workflow. It also includes the codes that perform statistical tests using R with RStudio.</p>
 <ol start="4" type="1">
@@ -665,25 +671,25 @@ Table&nbsp;4: Significant Predictors of Energy Burden
 
     <script>
       // Create table-specific functions using external factory
-      const tableFns_3eorx66190hy5bzg3rwc = TinyTable.createTableFunctions("tinytable_3eorx66190hy5bzg3rwc");
+      const tableFns_g6jp2fv2upmd5ap6en26 = TinyTable.createTableFunctions("tinytable_g6jp2fv2upmd5ap6en26");
       // tinytable span after
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '13', j: 2 } ], css_id: 'tinytable_css_6o6u3jjs6lvlv8e8zda1',}, 
-          { positions: [ { i: '6', j: 2 } ], css_id: 'tinytable_css_jtxpfmmrzd890e7fr7ej',}, 
-          { positions: [ { i: '1', j: 2 }, { i: '2', j: 2 }, { i: '3', j: 2 }, { i: '4', j: 2 }, { i: '5', j: 2 }, { i: '7', j: 2 }, { i: '8', j: 2 }, { i: '9', j: 2 }, { i: '10', j: 2 }, { i: '11', j: 2 }, { i: '12', j: 2 } ], css_id: 'tinytable_css_95m29fyl73qact13yg0h',}, 
-          { positions: [ { i: '0', j: 2 } ], css_id: 'tinytable_css_d76nd2zh2p93w4nuaghh',}, 
-          { positions: [ { i: '13', j: 1 } ], css_id: 'tinytable_css_fqd8krum9ae31j9rtn00',}, 
-          { positions: [ { i: '6', j: 1 } ], css_id: 'tinytable_css_nffha288hraje1fvxkfk',}, 
-          { positions: [ { i: '1', j: 1 }, { i: '2', j: 1 }, { i: '3', j: 1 }, { i: '4', j: 1 }, { i: '5', j: 1 }, { i: '7', j: 1 }, { i: '8', j: 1 }, { i: '9', j: 1 }, { i: '10', j: 1 }, { i: '11', j: 1 }, { i: '12', j: 1 } ], css_id: 'tinytable_css_t90ointmdcxgynmm5cck',}, 
-          { positions: [ { i: '0', j: 1 } ], css_id: 'tinytable_css_fqvfa6x9c8r6r1n6x8w4',}, 
+          { positions: [ { i: '13', j: 2 } ], css_id: 'tinytable_css_7fuikgupw1ofjjta2it8',}, 
+          { positions: [ { i: '6', j: 2 } ], css_id: 'tinytable_css_c17en8krvjx7ol0pfani',}, 
+          { positions: [ { i: '1', j: 2 }, { i: '2', j: 2 }, { i: '3', j: 2 }, { i: '4', j: 2 }, { i: '5', j: 2 }, { i: '7', j: 2 }, { i: '8', j: 2 }, { i: '9', j: 2 }, { i: '10', j: 2 }, { i: '11', j: 2 }, { i: '12', j: 2 } ], css_id: 'tinytable_css_5t86jtjabca3xb29h648',}, 
+          { positions: [ { i: '0', j: 2 } ], css_id: 'tinytable_css_3qtryqiee70wo01x7613',}, 
+          { positions: [ { i: '13', j: 1 } ], css_id: 'tinytable_css_kb7m6p2g9sl7zm7qdfav',}, 
+          { positions: [ { i: '6', j: 1 } ], css_id: 'tinytable_css_gji6kba71dsengba82gt',}, 
+          { positions: [ { i: '1', j: 1 }, { i: '2', j: 1 }, { i: '3', j: 1 }, { i: '4', j: 1 }, { i: '5', j: 1 }, { i: '7', j: 1 }, { i: '8', j: 1 }, { i: '9', j: 1 }, { i: '10', j: 1 }, { i: '11', j: 1 }, { i: '12', j: 1 } ], css_id: 'tinytable_css_r7jdwzaswxoa1gaqbdtf',}, 
+          { positions: [ { i: '0', j: 1 } ], css_id: 'tinytable_css_1mpsj5uexw3eribjvzga',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  tableFns_3eorx66190hy5bzg3rwc.styleCell(cell.i, cell.j, group.css_id);
+                  tableFns_g6jp2fv2upmd5ap6en26.styleCell(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -692,17 +698,17 @@ Table&nbsp;4: Significant Predictors of Energy Burden
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.css">
     <style>
     /* tinytable css entries after */
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_6o6u3jjs6lvlv8e8zda1, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_6o6u3jjs6lvlv8e8zda1 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_jtxpfmmrzd890e7fr7ej, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_jtxpfmmrzd890e7fr7ej {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_95m29fyl73qact13yg0h, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_95m29fyl73qact13yg0h { text-align: center }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_d76nd2zh2p93w4nuaghh, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_d76nd2zh2p93w4nuaghh {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_fqd8krum9ae31j9rtn00, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_fqd8krum9ae31j9rtn00 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_nffha288hraje1fvxkfk, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_nffha288hraje1fvxkfk {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_t90ointmdcxgynmm5cck, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_t90ointmdcxgynmm5cck { text-align: left }
-    #tinytable_3eorx66190hy5bzg3rwc td.tinytable_css_fqvfa6x9c8r6r1n6x8w4, #tinytable_3eorx66190hy5bzg3rwc th.tinytable_css_fqvfa6x9c8r6r1n6x8w4 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_7fuikgupw1ofjjta2it8, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_7fuikgupw1ofjjta2it8 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_c17en8krvjx7ol0pfani, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_c17en8krvjx7ol0pfani {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_5t86jtjabca3xb29h648, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_5t86jtjabca3xb29h648 { text-align: center }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_3qtryqiee70wo01x7613, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_3qtryqiee70wo01x7613 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_kb7m6p2g9sl7zm7qdfav, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_kb7m6p2g9sl7zm7qdfav {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_gji6kba71dsengba82gt, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_gji6kba71dsengba82gt {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_r7jdwzaswxoa1gaqbdtf, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_r7jdwzaswxoa1gaqbdtf { text-align: left }
+    #tinytable_g6jp2fv2upmd5ap6en26 td.tinytable_css_1mpsj5uexw3eribjvzga, #tinytable_g6jp2fv2upmd5ap6en26 th.tinytable_css_1mpsj5uexw3eribjvzga {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
     </style>
     <div class="container">
-      <table class="tinytable" id="tinytable_3eorx66190hy5bzg3rwc" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="tinytable" id="tinytable_g6jp2fv2upmd5ap6en26" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <caption>Significant Predictors of Energy Burden</caption>
         <thead>
               <tr>
