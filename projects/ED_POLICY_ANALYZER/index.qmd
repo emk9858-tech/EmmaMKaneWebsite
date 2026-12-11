@@ -29,25 +29,25 @@ Selected indicators based on the weighted decision model include:
 
 Measures the extent to which a policy achieves its intended goals and produces desired outcomes.
 
-![Effectiveness impact scores for each policy proposal](files/effectiveness.png){width=700}
+![Effectiveness impact scores for each policy proposal](files/effectiveness.png){width=600}
 
 ### Cost
 
 Measures the financial resources required to implement and maintain a policy.
 
-![Cost efficiency scores for each policy proposal](files/cost_efficiency.png){width=700}
+![Cost efficiency scores for each policy proposal](files/cost_efficiency.png){width=600}
 
 ### Equity
 
 Measures how much access is given to diverse student populations.
 
-![Equity impact scores for each policy proposal](files/equity.png){width=700}
+![Equity impact scores for each policy proposal](files/equity.png){width=600}
 
 ### Overall
 
 Explains the overall measure of the policy’s impact and value.
 
-![Overall policy impact scores for each proposal](files/overall.png){width=700}
+![Overall policy impact scores for each proposal](files/overall.png){width=600}
 
 ## Full Project Description Write up 
 
