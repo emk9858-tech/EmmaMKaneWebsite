@@ -2,23 +2,23 @@
 title: "Energy Burden in Monroe County, NY"
 date: "2026-12"
 image: /projects/energy-burden/index_files/figure-html/fig-energy-burden-1.png
-description: "An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset. The R script for processing the dataset can be found [here](https://github.com/emk9858-tech/energy-burden)."
+description: "An analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset."
 categories: [Statistical Analysis, R Programming, Public Policy]
 execute:
   echo: false
 ---
+## Project Overview 
+  - Requirements: Perform three types of statistical analyses to examine the relationship between energy burden and housing, demographic, and educational characteristics across census tracts in Monroe County, New York.  
+  - This project was conducted as part of the Applied Statistics (STAT 614) course at Rochester Institute of Technology. The R script for processing the dataset can be found [here](https://github.com/emk9858-tech/energy-burden). 
+
 
 ## Data Preparation
 
 1.  Data Source
 
-For the statistical analyses required for the project fulfillment, data was retrieved from the Better Building's Clean Energy for Low Income Communities Accelerator's Low-Income Energy Affordability Data (LEAD) Tool's 2022 data release.
-
-The LEAD data set provides housing and energy characteristics for the low-and moderate- income communities: income, energy expenditures, fuel type, housing type, and population demographics and educational attainment.
+Data was retrieved from the Better Building's Clean Energy for Low Income Communities Accelerator's Low-Income Energy Affordability Data (LEAD) Tool's 2022 data release. The LEAD data set provides housing and energy characteristics for the low-and moderate- income communities: income, energy expenditures, fuel type, housing type, and population demographics and educational attainment.
 
 2.  Link
-
-    Data file is also attached to the project submission for reference in case of any difficulty of looking for the data set online.
     - https://data.openei.org/submissions/6219
 
 3.  Data Cleaning
