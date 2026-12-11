@@ -1,5 +1,5 @@
 ---
-title: "Education Policy Analyzer Tool: Analyzing the Impact of Policy Changes using a Weighted Decision Model."
+title: "Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model."
 date: 2026-12
 image: /projects/ED_POLICY_ANALYZER/files/overall.png
 categories: [Education, R Programming, Public Policy]
