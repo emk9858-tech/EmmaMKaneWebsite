@@ -1,7 +1,7 @@
 ---
 title: "Text Analysis: CNN vs Wolf of Wall Street."
 date: 2026-12
-image: /projects/ED_POLICY_ANALYZER/files/word_cloud.png
+image: /projects/text-analysis/files/word_cloud.png
 categories: [Text Analysis, R Programming]
 --- 
 
