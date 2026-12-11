@@ -4,9 +4,9 @@ page-layout: full
 listing:
   contents: "*/index.qmd"
   type: grid
-  fields: [image, title, description, date]
+  fields: [image, title, description, categories, date]
   sort: "date desc"
-  categories: true
+  categories: false
   sort-ui: false
   filter-ui: true
 ---

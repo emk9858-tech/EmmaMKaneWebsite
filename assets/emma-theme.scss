@@ -240,22 +240,21 @@ h3 {
   overflow: hidden;
 }
 
-// Keep the project category filters compact instead of stacking them in a tall sidebar.
-body:has(.quarto-listing-container-grid) #quarto-margin-sidebar {
-  width: 12rem;
-}
-
-body:has(.quarto-listing-container-grid) .quarto-listing-category.category-default {
+// Show project categories as compact labels inside each card.
+.quarto-listing-container-grid .listing-categories {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem;
 }
 
-body:has(.quarto-listing-container-grid) .quarto-listing-category .category {
+.quarto-listing-container-grid .listing-categories a,
+.quarto-listing-container-grid .listing-categories .listing-category {
   display: inline-block;
   margin: 0;
-  padding: 0.15rem 0.4rem;
-  font-size: 0.85rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  background-color: #F9F4F7;
+  font-size: 0.75rem;
 }
 
 // ============================================
