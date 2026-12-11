@@ -240,6 +240,24 @@ h3 {
   overflow: hidden;
 }
 
+// Keep the project category filters compact instead of stacking them in a tall sidebar.
+body:has(.quarto-listing-container-grid) #quarto-margin-sidebar {
+  width: 12rem;
+}
+
+body:has(.quarto-listing-container-grid) .quarto-listing-category.category-default {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+body:has(.quarto-listing-container-grid) .quarto-listing-category .category {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 0.4rem;
+  font-size: 0.85rem;
+}
+
 // ============================================
 // Callouts
 // ============================================
