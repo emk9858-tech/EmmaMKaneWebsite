@@ -13,14 +13,14 @@ Methods utilized in this analysis include:
   - Text Preprocessing and Cleaning was done on RStudio 
   - All visualizations were produced using Tableau  
 
-My role in this project was to conduct the sentiment anlaysis and topic modeling, including data preprocessing and cleaning.
+My role in this project was to conduct the sentiment anlaysis and topic modeling, including data preprocessing and cleaning. R Script for this project can be found in the [GitHub Repository](https://github.com/emk9858-tech/text-analysis). 
 
 Significant themes and differences in the communication styles of the two accounts were identified through the analysis. 
 
  - Using LDA, we identified the top frequently used words; these were clustered into four groups for both accounts.  
 
- ![LDA Results Summarized into a Table](files/LDA_summary_table.png){width=600} 
+ ![LDA Results Summarized into a Table](files/LDA_summary_table .png){width=600} 
 
 When comparing both accounts' word choices, CNN focused more on sharing current events updates and politicial events, including the President Trump, which has been classifed as a positive word when analyzing the sentiment of the tweets. In contrast, the Wolf of Wall Street account focused more on financial and business-related topics, including stock market updates and investment advice.  
- ss
+
 ![Word Cloud of Both Accounts, organized by sentiment](files/word_cloud.png){width=600}
