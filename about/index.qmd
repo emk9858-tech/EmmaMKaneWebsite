@@ -42,17 +42,7 @@ resources:
 ::: {#hero-heading}
 <div class="h1">Hey, I'm happy you're here</div>
 
-
-::: {.grid}
-::: {.g-col-6}
-![First picture](../assets/images/emmagrad-9_Original.jpg)
-:::
-
-::: {.g-col-6}
-![Second picture](../assets/images/IMG_2562_Original.jpg)
-:::
-:::
-
+I am a recent graduate from the Rochester Institute of Technology with a B.S. in Public Policy and a current Master of Business Administration student in Data Analytics and Management. My research interests include Deaf and Hard of Hearing education, educational outcomes, educational policy, data-driven decision making, and the K-12 pipeline. 
 
 
 Connect with me on [LinkedIn](https://linkedin.com/in/emmamkane).
