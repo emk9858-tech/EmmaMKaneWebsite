@@ -757,5 +757,11 @@ qqline(residuals(mlr_model), col = "red", lwd = 2)
 ```
 
 
-# Appendix 
+# Policy Implications  
+
+1. The findings suggest that energy burden is not evenly distributed across census tracts in Monroe County, New York. Instead, it is concentrated among the Black and other racial minority, as well as lower educated populations. This finding indicates that energy policies should consider the intersection of race, education, and energy burden to ensure equitable access to affordable energy for all residents. 
+
+2. The results of the multiple linear regression anlaysis indicates that educational attainment and racial composition are significant predictors of energy burden. Therefore, policymakers must target at least two key areas to reduce energy burden: (1) providing programming that ensures residents' access to energy through energy assistance programs and (2) implementing educational initatives that promote energy literacy and energy efficiency practices. 
+
+
 
