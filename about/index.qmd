@@ -44,12 +44,28 @@ resources:
 
 
 ::: {.grid}
-::: {.g-col-6}
+::: {.g-col-4}
 ![First picture](../assets/images/emmagrad-9_Original.jpg)
 :::
 
-::: {.g-col-6}
+::: {.g-col-4}
 ![Second picture](../assets/images/IMG_2562_Original.jpg)
+:::
+
+::: {.g-col-4}
+![Third picture](../assets/images/IMG_1278_Original.PNG)
+:::
+
+::: {.g-col-4}
+![Fourth picture](../assets/images/IMG_3435_Original.jpg)
+:::
+
+::: {.g-col-4}
+![Fifth picture](../assets/images/IMG_1277_Original.PNG)
+:::
+
+::: {.g-col-4}
+![Sixth picture](../assets/images/IMG_1276_Original.PNG)
 :::
 :::
 
