@@ -100,6 +100,7 @@ $$
 $$H_0: \beta_4 = 0 $$
 
 $$ H_A: \beta_4 \neq 0 $$
+
 # Results
 
 ## Descriptive Statistics  
