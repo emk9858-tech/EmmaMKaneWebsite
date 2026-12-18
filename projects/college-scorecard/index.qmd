@@ -1,0 +1,791 @@
+---
+title: "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor's Degree Granting Institutions?" 
+date: "2026-12-17" 
+image: /projects/college-scorecard/index_files/figure-html/fig-earnings-dist-1.png 
+description: "An analysis of the College Scorecard dataset to identify institutional characteristics that predict student outcomes, including graduation rates and median earnings five years after graduation." 
+execute: 
+  echo: false 
+---
+
+# Executive Summary
+
+As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities.
+
+# Introduction
+
+Employers have prioritized higher education credentials for hiring employees in higher-skilled professions. As a result, individuals with higher education are associated with greater economic mobility and more career opportunities [@JohnsonHans2018]. Not only does higher education ensures lifelong financial security, it also enables a higher level of social mobility as prior research has shown [@Haveman2006]. @Haveman2006 also emphasized the importance of the family's role in shaping students' access to social mobility and economic security; the socioeconomic status of the families is an important factor to consider in analyzing higher education institutions' performance in student outcomes. While higher education has been widely recognized as a key driver of individual success and societal well being, persistent structural barriers to access underscores the importance of higher education policies aimed at promoting equity and opportunity for all students [@JohnsonHans2018; @Haveman2006].
+
+Such structural barriers can create a generational cycle of struggles and inequalities. The biggest known barrier to accessing to higher education is the rising costs of the cost of attendance. @HansonMelanie2026 found that the average costs of attending a public 4-year institution versus private institutions are dramatically different (about \$30,000, \$60,000, respectively). Overall costs have sharply increased in the recent years. The sharp increase in college costs has highlighted a significant barrier for many low-income families to preserve towards the degree completion, limiting their opportunities to economic mobility and security [@Lynch1998; @Haveman2006]. Albeit the financial huddle, students of lower social economic status still face additional barriers in preserving through coursework, due to the lack of support, access to resources, and social capital. @Yigiter2025 found a positive relationship between individual achievement and institution SES levels, which plays a significant role in predicting individual students' achievement in post secondary institutions. Lower SES students are more likely to struggle and experience barriers in accessing academic achievement in college settings. These findings highlight the importance of considering both financial and socioeconomic factors when examining higher education inequality, as disparities in resources and institutional characters can significantly influence students' ability to access, persist in, and successfully complete higher education.
+
+# Methodology
+
+### Data Source
+
+The data set in this analysis is retrieved from the College Scorecard, maintained by the U.S. Department of Education. In this data set, it consists of institutional variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year. 
+
+### Data Preparation
+
+All statistical analyses were conducted using R and RStudio. Data cleaning procedures included selecting relevant variables, renaming readability, and removing missing values, and converting variables. The analytic data set was filtered to only institutions that grant Bachelor's degree (1,946), however, after removing the missing observations, the final number of observations is 1,585, resulting in 368 removed observations. 
+
+### Data Analysis
+ 
+Several statistical methods were employed to address the study's research questions. A one-sample t-test was determined whether the average graduation rate among U.S. bachelor's-degree-granting institutions differed from the national benchmark of 60%  analyzed in Hanson's research [@HansonMelanie2026]. A two-samples t-test compared the median earnings five years between public and private institutions, using the institution_group variable (grouped both types of private institutions into one group). Multiple linear regression analysis was created to identify which institutional characteristics that best predict post-graduation median earnings. Several model specifications were estimated and compared using model fit statistics. Nonlinear regression analysis was subsequently estimated by including both median debt and a squared debt term to examine whether the relationship between student debt and median post secondary earnings exhibited diminishing returns. Finally, postestimation predictions were generated from the final regression model to provide hypothetical guesses for two mock institutions with different institutional characteristics. 
+
+##### *One-Sample T-Test*:
+
+Is the average graduation rate among U.S bachelor's degree institutions significantly different from 60%? 
+
+$$H_0: \mu = 0.60$$ $$H_a: \mu \neq 0.60$$
+
+##### *Two-Samples T-Test*:
+
+Do private institutions produce higher post-secondary earnings than public institutions?
+
+$$ H_0: \mu_{Private} = \mu_{Public}$$
+
+$$ H_A: \mu_{Private} > \mu_{Public}$$
+
+##### *Multiple Linear Regression*:
+
+Which institutional characteristics can be used to predict median earnings five years after graduation?
+
+The multiple linear regression equation can be explained by:
+
+$$
+\begin{aligned}
+\text{MedianEarnings}_i =\;& \beta_0
++ \beta_1(\text{GraduationRate}_i) \\
+&+ \beta_2(\text{RetentionRate}_i) \\
+&+ \beta_3(\text{Debt}_i) \\
+&+ \beta_4(\text{Cost}_i) \\
+&+ \beta_5(\text{PellRate}_i) \\
+&+ \beta_6(\text{EnrollmentSize}_i) \\
+&+ \boldsymbol{\gamma}^{T}(\text{InstitutionType}_i) \\
+&+ \beta_7(\text{BlackShare}_i) \\
+&+ \beta_8(\text{HispanicShare}_i)
++ \epsilon_i
+\end{aligned}
+$$
+
+$$H_0: \beta_1 = \beta_2 = \cdots = \beta_{8} = 0
+$$
+
+$$
+H_A: \text{At least one } \beta_j \neq 0
+$$
+
+##### *Nonlinear Modeling*:
+
+Does student debt have diminishing returns for post-secondary earnings among U.S. bachelor's-degree-granting institutions?
+
+The nonlinear modeling can be described in the equation below:
+
+$$
+\begin{aligned}
+\text{MedianEarnings}_i =\;& \beta_0
++ \beta_1(\text{GraduationRate}_i) \\
+&+ \beta_2(\text{RetentionRate}_i) \\
+&+ \beta_3(\text{Debt}_i) \\
+&+ \beta_4(\text{Debt}_i^2) \\
+&+ \beta_5(\text{Cost}_i) \\
+&+ \beta_6(\text{PellRate}_i) \\
+&+ \beta_7(\text{EnrollmentSize}_i) \\
+&+ \boldsymbol{\gamma}^{T}(\text{InstitutionType}_i) \\
+&+ \beta_8(\text{BlackShare}_i) \\
+&+ \beta_9(\text{HispanicShare}_i)
++ \epsilon_i
+\end{aligned}
+$$
+
+$$H_0: \beta_4 = 0 $$
+
+$$ H_A: \beta_4 \neq 0 $$
+# Results
+
+## Descriptive Statistics  
+
+This analysis included 1,585 U.S. bachelor's-degree-granting institution. Table A3 indicated an average graduation rate of 55% (SD = 0.19), retention rate of 75% (SD = 0.13), median institutional earnings of \$63,301.66 (SD = $15,812.52, and average cost of attendance of \$44,061. The distribution of median earnings five years after graduation is slightly right-skewed with most values cluster between \$40,000 and \$80,000. 
+
+## One-Sample T-Test
+
+A one-sample t-test revealed that the average graduation rate was significantly below the 60% national benchmark, t(1584) = -9.98, p > 0.001. 
+
+## Two Samples T-Test 
+
+A two-samples t-test indicated no significant evidence that private institutions had higher median earnings five years after graduation, t(1516) = 0.71, p = .763. 
+
+## Multiple Linear Regression Model 
+
+The model identified retention rates, cost of attendance, Pell Grant recipient rates, enrollment size, institutional type, and racial composition as statistically significant predictors of median earnings (p < 0.05). In the full regression model explained 39.1% of the variation in median earnings ($R^2$ = 0.391) and it is the strongest model out of three models created ($R^2_{adj}$ = .387). 
+ 
+## Model Diagnostics 
+
+Model diagnostics were evaluated for model assumptions. Further visual inspections of the model diagnostic plots of the full regression model. The diagnostic plots revealed several assumption violations, suggesting heteroscedasticity, high leverage, and satisfying the normality requirement. These findings suggest that the full regression model does not fully satisfy the assumptions of ordinary least squares regression. 
+
+## Nonlinear Regression Modeling 
+
+The nonlinear regression model revealed a significant quadratic relationship between student debt and median earnings (p = 0.003), highlighting diminishing returns. However, the model slightly improved in Adjusted $R^2$ value (0.390), compared to the full linear regression model (0.0387). This suggests the limited additional explanatory power.  
+
+## Postestimation 
+
+The post estimation analysis predicted two hypothetical institutions with polarizing characteristics: \$54,557.38 (SE = \$1019.00) for the lower-performing institution and \$75,230.03 (\$783.56)for the higher performing institution, representing the difference of \$20,672.65. These findings highlight the relationship between institutional characteristics and predicted median post secondary earnings.
+
+# Discussion
+
+The findings highlight the importance of institutional and socioeconomic characteristics in analyzing the institutional performance with median earnings as the outcome variable. Accessing higher education continues to play a valuable role in securing economic and social mobility security, as well as career opportunities [@HansonMelanie2026;Haveman2006;@Yigiter2025]. Our findings suggest that institutional financial and socioeconomic characteristics are significantly associated with median earnings. In particular, institutions with higher rates of Pell Grant recipients were associated with lower median earnings, highlighting persistent socioeconomic barriers surrounding the access to resources, information, and opportunities. Additionally, retention rates are another important predictor of higher median earnings (p = 0.001), representing an increase of \$117 for each additional one-point percentage increase in retention rates, holding other variables constant significant relationship between retention rates and median earnings underscores the need to design institutional policies that support students in preserving college.  
+
+The average graduation rate among U.S. bachelor's-degree-granting institutions was 55.2%, which is significantly below the previous rate of 60%, suggesting that there are more challenges in completing degrees in the recent years. Lower graduation rates may indicate significant barriers in accessing higher education in the recent years. Although graduation rates were significantly associated with median earnings in the institutional model, however, graduation rates were no longer statistically significant in the full regression model after controlling for financial and demographic characteristics. One of the possible factors that could explain the lack of significance of graduation rates is the lack of support and community in completing degrees. @LynchLynch1998 emphasized the importance of diversity on campus with supporting students' academic achievement. Similarly, the two-samples t-test found no significant results between private and public institutions in completing a degree. The lack of significance suggests that more students and families are prioritizing the cost of attendance when picking colleges, highlighting the need of college affordability policies. 
+
+Moreover, our nonlinear model further advocate the need for college affordability policies. The model reveals the significant quadratic relationship between student debt and median earnings (p = 0.003), suggesting diminishing returns as median student debt increases. Nevertheless, the explanatory power ($R^2$ = 0.390) of the model represent the modest improvement from the linear model ($R^2$ = 0.387). This finding suggests that potential financial returns should be computed, alongside with student debt, when evaluating higher education institutions.  
+
+The full regression model's explanatory power ($R^2$), the strongest explanatory, suggests that combining financial, institutional, and demographic characteristics help to create a comprehensive understanding of median postsecondary earnings. This can be further supported by the postestimation model, which revealed a predicted difference of \$20,673 in median earnings when evaluating two hypothetical institutions with different characteristics. A modest difference like this one can support the need of evaluating multiple institutional factors when assessing student outcomes. For policymakers and higher education administrators, the findings underscore the gaps in existing policies and the critical importance of including socioeconomic and institutional resources when designing policies that promote educational equity and economic mobility. 
+
+Our findings have implications for higher education policy and institutional decision-making. A thorough evaluation of the institutional performance must expand beyond merely analyzing on graduation rates or institutional types. Ultimately, relying on the College Scorecard data can support evidence-based policies that support accountability, equal opportunities, and economic mobility.   
+
+# Limitations and Future Directions 
+
+The study has several limitations that can impact the robustness of statistical inference. First, missing data reduced the analytic dataset from 1,946 to 1,585 institutions. Our statistical analyses relied on institutional-level data, overlooking individual student outcomes. The reliability of statistical inference may be influenced due to heteroscedasticity, non-normal residuals, and potentially influential observations. Furthermore, the analysis relied on a single cross-sectional dataset, excluding any time-related changes in institutional characteristics and student outcomes. Future research should incorporate longitudinal data and include more academic-related observations, such as tutoring, faculty's credentials, and career-related resources availability. 
+
+# References
+
+<!-- References will auto-populate in the refs div below -->
+
+::: {#refs}
+:::
+
+# Appendix
+
+```{r}
+#| include: false
+
+###########      SET UP       ####################################
+
+library(tidyverse) # Data import and cleaning
+library(dplyr) # Data Manipulation 
+library(ggplot2) # Visualizations 
+library(caret) # Model performance
+library(modelsummary)
+library(knitr) # Tables/Graphs
+library(kableExtra) # Tables/Graphs
+library(car) # Regression Diagnostics 
+library(tidyr) # Data Manipulation  
+library(psych) # Summaries
+library(broom)
+
+
+# Read the data
+scorecard <- read_csv("~/Downloads/Most-Recent-Cohorts-Institution.csv")
+
+#Filter only Bachelor's Granting Institutions
+
+bachelors <- scorecard %>%
+  filter(PREDDEG == 3)  
+
+###########      DATA PROCESSING & CLEANING #################################### 
+
+# Get test variables 
+
+scorecard_clean <- bachelors %>%
+  select(
+    UNITID,
+    INSTNM,
+    # Outcome
+    MD_EARN_WNE_5YR,
+    # Student success
+    C150_4,
+    RET_FT4,
+    # Affordability
+    DEBT_MDN,
+    PCTPELL_DCS,
+    COSTT4_A,
+    # Institution characteristics
+    CONTROL,
+    UGDS,
+    # Race composition
+    UGDS_WHITE,
+    UGDS_BLACK,
+    UGDS_HISP,
+    UGDS_ASIAN,
+  ) %>% 
+  # Rename variable names for easier readability
+  rename( 
+    name = INSTNM, 
+    med_earnings = MD_EARN_WNE_5YR,
+    graduation_rate = C150_4,
+    retention_rate = RET_FT4,
+    debt = DEBT_MDN,
+    pell_rate = PCTPELL_DCS,
+    institution_type = CONTROL,
+    cost = COSTT4_A,
+    enrollment_size = UGDS, 
+    white_share = UGDS_WHITE, 
+    black_share = UGDS_BLACK,
+    hispanic_share = UGDS_HISP,
+    asian_share = UGDS_ASIAN) 
+
+# Inspect the data  
+
+missing_values <- colSums(is.na(scorecard_clean))   
+
+# Convert median earnings & debt to numeric 
+scorecard_clean <- scorecard_clean %>%
+  mutate(
+    med_earnings = as.numeric(med_earnings), 
+    debt = as.numeric(debt)
+  )
+
+# Make institution type a factor variable 
+
+scorecard_clean <- scorecard_clean %>%
+  mutate(
+    institution_type = factor(
+      institution_type,
+      levels = c(1, 2, 3),
+      labels = c(
+        "Public",
+        "Private Nonprofit",
+        "Private For-Profit"
+      )
+    )
+  )
+
+
+scorecard_clean <- scorecard_clean %>%
+  mutate(
+    institution_group = ifelse(
+      institution_type == "Public",
+      "Public",
+      "Private"
+    ),
+    institution_group = factor(
+      institution_group,
+      levels = c("Public", "Private")
+    )
+  )
+
+# Drop all NA values 
+
+analysis <- scorecard_clean %>%
+  drop_na() 
+
+```
+ 
+```{r} 
+#| echo: false 
+#| label: tbl-variable-description
+#| caption: "Variable Description Table"
+
+library(dplyr)
+
+variable_desc <- tibble(
+  Variable = names(analysis),
+  Type = sapply(analysis, class)
+) %>%
+  mutate(
+    Description = case_when(
+      Variable == "med_earnings" ~ "Median earnings after graduation",
+      Variable == "graduation_rate" ~ "Graduation rate",
+      Variable == "retention_rate" ~ "Retention rate",
+      Variable == "debt" ~ "Median student debt",
+      Variable == "cost" ~ "Cost of attendance",
+      Variable == "pell_rate" ~ "Pell Grant recipient rate",
+      Variable == "enrollment_size" ~ "Enrollment size",
+      Variable == "institution_type" ~ "Institution type",
+      TRUE ~ "Demographic measure"
+    )
+  )
+
+kable(
+  variable_desc,
+  caption = "Variable Names and Data Types"
+)
+```
+
+```{r}
+#| echo: false
+#| label: tbl-missing
+#| tbl-cap: "Missing Values by Variable"
+
+missing_values_tbl <- scorecard_clean %>%
+    select(-institution_type) %>%
+  summarise(across(everything(), ~ sum(is.na(.)))) %>%
+  pivot_longer(
+    everything(),
+    names_to = "Variable",
+    values_to = "Missing"
+  ) %>%
+  mutate(
+    Percent_Missing = round(
+      Missing / nrow(scorecard_clean) * 100,
+      2
+    )
+  ) %>% 
+  filter(Missing > 0) %>%
+  arrange(desc(Missing))
+
+missing_values_tbl %>%
+  kable(
+    col.names = c("Variable", "Missing", "Percent Missing (%)"),
+    align = c("l", "c", "c")
+  )
+
+```
+
+
+```{r}
+#| echo: false
+#| label: tbl-variable-summary
+#| tbl-cap: "Descriptive Statistics for Study Variables"
+
+summary_tbl <- analysis %>%
+  select(where(is.numeric),-UNITID) %>%
+  pivot_longer(everything()) %>%
+  group_by(name) %>%
+  summarise(
+    Mean = round(mean(value), 2),
+    SD = round(sd(value), 2),
+    Min = round(min(value), 2),
+    Max = round(max(value), 2)
+  )
+
+kable(
+  summary_tbl,
+  col.names = c("Variable", "Mean", "SD", "Min", "Max")
+)
+```
+
+
+```{r}
+#| echo: false 
+#| label: fig-earnings-dist
+#| fig-cap: "Distribution of Median Earnings Five Years After Graduation"
+#| fig-width: 5
+#| fig-height: 3
+#| out-width: "75%"
+#| fig-align: center
+
+# Histogram of Median Earnings 
+
+ggplot(
+  analysis,
+  aes(x = med_earnings)
+) +
+  geom_histogram(
+    binwidth = 5000,
+    fill = "#1F4E79",
+    color = "white"
+  ) +
+  labs(
+    x = "Median Earnings Five Years After Graduation ($)",
+    y = "Number of Institutions"
+  ) +
+  theme_minimal() +
+  theme(
+    plot.title = element_text(
+      hjust = 0.5,
+      face = "bold"
+    )
+  )
+```
+
+
+
+```{r}
+#| echo: false
+#| label: fig-grad-rate
+#| fig-cap: "Boxplot of Median Earnings by Institutional Type" 
+#| fig-width: 5
+#| fig-height: 3
+#| fig-align: center
+
+# Distribution of Median Earnings by Institutional Type 
+
+ggplot(
+  analysis,
+  aes(
+    x = institution_type,
+    y = med_earnings,
+    fill = institution_type
+  )
+) +
+  geom_boxplot() +
+  scale_fill_brewer(palette = "Set2") +
+  labs(
+    x = "Institution Type",
+    y = "Median Earnings Five Years after Graduation"
+  ) +
+  theme_minimal() +
+  theme(
+  legend.position = "bottom",
+  legend.title = element_blank()
+)
+```
+
+```{r}
+#| echo: false
+#| label: tbl-ttest-grad-rate
+#| tbl-cap: "One Sample T-Test Results"  
+
+grad_ttest <-t.test(analysis$graduation_rate, mu = 0.60, alternative = "two.sided")
+
+grad_ttest_tbl <- data.frame(
+  Mean = round(grad_ttest$estimate, 3),
+  Hypothesized_Mean = grad_ttest$null.value,
+  t = round(grad_ttest$statistic, 3),
+  df = round(grad_ttest$parameter, 0),
+  p = round(grad_ttest$p.value, 3)
+)
+
+knitr::kable(
+  grad_ttest_tbl,
+  caption = "Graduation Rates"
+)
+```
+
+```{r}
+#| echo: false 
+#| label: tbl-ttest-earnings-type
+#| tbl-cap: "Two-Samples T-Test Results" 
+
+private_public_ttest <- t.test(
+  med_earnings ~ institution_group,
+  data = analysis, 
+  alternative = "less"
+)
+
+type_inst_tbl <- data.frame(
+  Public_Mean = round(private_public_ttest$estimate[1], 2),
+  Private_Mean = round(private_public_ttest$estimate[2], 2),
+  t = round(private_public_ttest$statistic, 2),
+  df = round(private_public_ttest$parameter, 0),
+  p = round(private_public_ttest$p.value, 3)
+)
+
+knitr::kable(
+  type_inst_tbl,
+  caption = "Two-Sample t-Test Comparing Median Earnings by Institutional Type"
+)
+
+```
+
+
+```{r}
+#| echo: false 
+#| label: tbl-mlr-results
+#| tbl-cap: "Multiple Linear Regression Results" 
+
+# Define regression models
+models <- list(
+  "Full Model" = med_earnings ~ graduation_rate +
+    retention_rate + debt + cost + pell_rate +
+    enrollment_size + institution_type +
+    black_share + hispanic_share,
+
+  "Financial Model" = med_earnings ~
+    debt + cost + pell_rate,
+
+  "Institutional Model" = med_earnings ~
+    graduation_rate + retention_rate +
+    enrollment_size + institution_type,
+
+  "Demographic Model" = med_earnings ~
+    pell_rate + black_share + hispanic_share
+)
+
+# Run all regression models
+model_results <- lapply(models, function(formula) {
+  lm(formula, data = analysis)
+})
+
+
+reg_tbl <- imap_dfr(
+  model_results,
+  ~ tidy(.x) %>%
+    mutate(Model = .y, .before = 1)
+) %>%
+  mutate(
+    across(
+      c(estimate, std.error, statistic),
+      ~ round(.x, 2)
+    ),
+    p.value = round(p.value, 3)
+  )
+
+knitr::kable(
+  reg_tbl,
+  caption = "Multiple Linear Regression Results"
+)
+
+
+```
+
+```{r}
+#| echo: false 
+#| label: tbl-model-fit
+#| tbl-cap: "Model Fit Results"  
+#| warning: false
+
+model_comparison <- imap_dfr(
+  model_results,
+  ~ glance(.x) %>%
+    mutate(Model = .y, .before = 1)
+) %>%
+  select(
+    Model,
+    r.squared,
+    adj.r.squared,
+    AIC,
+    BIC,
+    nobs
+  ) %>%
+  mutate(
+    across(
+      c(r.squared, adj.r.squared, AIC, BIC),
+      ~ round(.x, 3)
+    )
+  )
+
+knitr::kable(
+  model_comparison,
+  caption = "Regression Model Comparison"
+)
+
+```
+
+```{r}
+#| echo: false 
+#| label: fig-regression-coef
+#| fig-cap: "Regression Coefficients" 
+#| warning: false
+
+coef_data <- imap_dfr(
+  model_results,
+  ~ tidy(.x, conf.int = TRUE) %>%
+    mutate(Model = .y)
+) %>%
+  filter(term != "(Intercept)")
+
+ggplot(coef_data,
+       aes(x = estimate, y = reorder(term, estimate))) +
+  geom_point(color = "steelblue", size = 2) +
+  geom_errorbarh(
+    aes(xmin = conf.low, xmax = conf.high),
+    height = 0.2
+  ) +
+  geom_vline(xintercept = 0, linetype = "dashed") +
+  facet_wrap(~ Model, scales = "free_y") +
+  labs(
+    title = "Regression Coefficients Across Models",
+    x = "Coefficient Estimate (95% CI)",
+    y = "Predictors"
+  ) +
+  theme_minimal()
+
+```
+
+
+```{r}
+
+#| label: fig-residuals
+#| fig-width: 4
+#| fig-height: 3
+#| out-width: "50%"
+#| fig-cap: "Actual vs Predicted Median Earnings"
+
+pred_data <- imap_dfr(
+  model_results,
+  ~ augment(.x) %>%
+    mutate(Model = .y)
+)
+
+ggplot(pred_data, aes(x = .fitted, y = med_earnings)) +
+  geom_point(alpha = 0.5, color = "steelblue") +
+  geom_abline(
+    slope = 1,
+    intercept = 0,
+    linetype = "dashed",
+    color = "red"
+  ) +
+  facet_wrap(~ Model, scales = "free") +
+  labs(
+    title = "Actual vs. Predicted Median Earnings",
+    x = "Predicted Median Earnings",
+    y = "Actual Median Earnings"
+  ) +
+  theme_minimal()
+```
+
+```{r}
+
+#| label: fig-hist-residual
+#| fig-width: 4
+#| fig-height: 3
+#| out-width: "50%"
+#| fig-cap: "Histogram of Model Residuals"
+
+ggplot(pred_data, aes(x = .fitted, y = .resid)) +
+  geom_point(alpha = 0.5, color = "steelblue") +
+  geom_hline(
+    yintercept = 0,
+    linetype = "dashed",
+    color = "red"
+  ) +
+  facet_wrap(~ Model, scales = "free") +
+  labs(
+    title = "Residual Diagnostics Across Models",
+    x = "Fitted Values",
+    y = "Residuals"
+  ) +
+  theme_minimal()
+
+```
+
+
+```{r}
+#| echo: false
+#| label: tbl-mlr-nonlinear
+#| tbl-cap: "Model Results"
+
+nonlinear_mlr <- lm(
+  med_earnings ~
+    graduation_rate +
+    retention_rate +
+    debt +
+    I(debt^2) +
+    cost +
+    pell_rate +
+    enrollment_size +
+    institution_type +
+    black_share +
+    hispanic_share,
+  data = analysis
+)
+
+non_mlr_tbl <- tidy(nonlinear_mlr) %>% 
+    mutate(
+    estimate = round(estimate, 2),
+    std.error = round(std.error, 2),
+    statistic = round(statistic, 2),
+    p.value = round(p.value, 3)
+  )
+
+knitr::kable(
+  non_mlr_tbl,
+  caption = "Nonlinear Modeling"
+)
+```
+
+```{r}
+#| label: fig-full-model-diagnostics
+#| fig-cap: "Full Regression Model Diagnostics"
+#| echo: false 
+
+
+# Select full regression model
+mlr_results <- model_results[["Full Model"]]
+
+par(mfrow = c(2, 2))
+plot(mlr_results)
+par(mfrow = c(1, 1))
+
+```
+
+```{r}
+#| echo: false
+#| label: tbl-comparison-model-fit
+#| tbl-cap: "Linear vs Nonlinear Results Model Fit" 
+#| warning: false
+
+comp_models <-data.frame(
+  Model = c("Linear", "Nonlinear"),
+  `Adjusted R²` = c(
+    round(summary(mlr_results)$adj.r.squared, 3),
+    round(summary(nonlinear_mlr)$adj.r.squared, 3)
+  )
+)
+
+knitr::kable(
+  comp_models,
+  caption = "Comparison of Linear and Nonlinear Regression Models"
+)
+
+```
+
+```{r}
+#| label: fig-nonlinear-debt
+#| fig-cap: "Nonlinear Relationship Between Student Debt and Median Earnings"
+#| fig-width: 3
+#| fig-height: 2
+#| out-width: "65%"
+#| echo: false
+
+ggplot(
+  analysis,
+  aes(
+    x = debt,
+    y = med_earnings
+  )
+) +
+  geom_point(
+    alpha = 0.2,
+    color = "#2C7FB8"
+  ) +
+  geom_smooth(
+    method = "lm",
+    formula = y ~ poly(x, 2),
+    color = "darkred",
+    linewidth = 1
+  ) +
+  labs(
+    x = "Median Student Debt ($)",
+    y = "Median Earnings Five Years After Graduation ($)"
+  ) +
+  theme_minimal()
+```
+
+```{r}
+#| echo: false
+#| label: tbl-postestimation
+#| tbl-cap: "Postestimation Predicted Earnings for Hypothetical Institutions" 
+#| warning: false
+
+
+#Postestimation
+
+predict_data <- data.frame(
+  graduation_rate = c(.40, .80),
+  retention_rate = c(.65, .90),
+  debt = c(12000, 18000),
+  cost = c(30000, 60000),
+  pell_rate = c(.60, .20),
+  enrollment_size = c(3000, 15000),
+  institution_type = factor(
+    c("Public", "Private Nonprofit"),
+    levels = levels(analysis$institution_type)
+  ),
+  black_share = c(.10,.10),
+  hispanic_share = c(.10,.10)
+)
+
+predictions <- predict(
+  mlr_results,
+  newdata = predict_data,
+  se.fit = TRUE
+)
+
+postest_tbl <- data.frame(
+  Scenario = c(
+    "Lower Performing Institution",
+    "Higher Performing Institution"
+  ),
+  Predicted_Earnings = round(predictions$fit, 2),
+  Standard_Error = round(predictions$se.fit, 2)
+)
+
+knitr::kable(
+  postest_tbl,
+  caption = "Postestimation Predicted Earnings"
+)
+
+```
+
