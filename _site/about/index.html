@@ -44,6 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-9cf3b44b1f02681f7f38a826832367d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -221,9 +224,24 @@ window.Quarto = {
 <div class="h1">
 Hey, I’m happy you’re here
 </div>
-<p>Thanks for stopping by!</p>
-<p>I work as a research assistant at the <a href="https://www.rit.edu/ntid/ccl">NTID Research Center on Culture and Language</a> at the Rochester Institute of Technology. My research intrests inlcude utilizing data to improve educational outcomes for Deaf and Hard of Hearing students.</p>
-<p>My current project with the NTID Research Center on Culture and Language aims to develop standardized assestment tools in American Sign Language to evaulate and screen for Alzheimer’s disease and dementia in Deaf and Hard of Hearing Older Adults. Learn more about our work <a href="https://pubmed.ncbi.nlm.nih.gov/41642783/">here</a>.</p>
+<div class="grid">
+<div class="g-col-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../assets/images/emmagrad-9_Original.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="First picture"><img src="../assets/images/emmagrad-9_Original.jpg" class="img-fluid figure-img" alt="First picture"></a></p>
+<figcaption>First picture</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../assets/images/IMG_2562_Original.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Second picture"><img src="../assets/images/IMG_2562_Original.jpg" class="img-fluid figure-img" alt="Second picture"></a></p>
+<figcaption>Second picture</figcaption>
+</figure>
+</div>
+</div>
+</div>
 <p>Connect with me on <a href="https://linkedin.com/in/emmamkane">LinkedIn</a>.</p>
 </div></div>
 </div>
@@ -704,6 +722,38 @@ Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies usi
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
