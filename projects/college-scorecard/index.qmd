@@ -1,6 +1,6 @@
 ---
 title: "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor's Degree Granting Institutions?" 
-date: "`r Sys.Date()`"
+date: "2026-12-19"
 format:
   html:
     toc: true
