@@ -578,3 +578,4 @@ postest_tbl %>%
 
 The difference in predicted median earnings between the two scenarios was approximately **`r money(prediction_difference)`**. This suggests that institutional characteristics, as illustrated in the full regression model, can have a substantial impact on postsecondary earnings. 
 
+View the full write-up of this project in the report [here](files/college_scorecard_report.pdf).
