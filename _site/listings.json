@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/about/index.html",
+    "listing": "/projects/index.html",
     "items": [
       "/projects/college-scorecard/index.html",
       "/projects/ED_POLICY_ANALYZER/index.html",
@@ -9,7 +9,7 @@
     ]
   },
   {
-    "listing": "/projects/index.html",
+    "listing": "/about/index.html",
     "items": [
       "/projects/college-scorecard/index.html",
       "/projects/ED_POLICY_ANALYZER/index.html",
