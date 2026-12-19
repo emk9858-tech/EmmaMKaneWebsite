@@ -126,6 +126,48 @@
     "text": "Analytical Methods\nTools: R, RStudio, tidyverse, ggplot2, broom, Quarto\nMethods:\n\nData cleaning\nDescriptive statistics\nHypothesis testing\nMultiple linear regression\nRegression diagnostics\nModel comparison\nPostestimation prediction"
   },
   {
+    "objectID": "projects/college-scorecard/index.html#distribution-of-postsecondary-earnings",
+    "href": "projects/college-scorecard/index.html#distribution-of-postsecondary-earnings",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Distribution of Postsecondary Earnings",
+    "text": "Distribution of Postsecondary Earnings\nThe average institutional median earnings five years after graduation was $63,302. The following histogram illustrates the distribution of institutional median earnings across the analytical sample, indicating that most institutions have median earnings between $40,000 and $80,000.\n\n\n\n\n\n\n\n\nFigure 1: Distribution of Institutional Median Earnings Five Years After Graduation"
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#graduation-rates",
+    "href": "projects/college-scorecard/index.html#graduation-rates",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Graduation Rates",
+    "text": "Graduation Rates\nThe average graduation rate among U.S. bachelor’s-degree-granting institutions was 55.2%. A one-sample t-test was conducted to determine whether the average graduation rate differed significantly from a 60% benchmark. The test showed that the t-test statistic was -9.98 with a p-value of &lt;0.001.\nResults indicated that the average graduation rate was significantly below the comparison benchmark, suggesting that many institutions may need to implement strategies to improve student retention and completion rates."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#public-versus-private-institutions",
+    "href": "projects/college-scorecard/index.html#public-versus-private-institutions",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Public Versus Private Institutions",
+    "text": "Public Versus Private Institutions\nAn independent two-sample t-test examined whether private institutions had higher institutional median earnings than public institutions. The boxplot illustrates the distribution of institutional median earnings by institutional control. The two-sample t-test had both types of private institutions combined into one category for comparison with public institutions.\n\n\n\n\n\n\n\n\nFigure 2: Institutional Median Earnings by Institutional Control\n\n\n\n\n\nResults indicate a p-value of 0.763 from the two-sided t-test. Findings show that there is no statistically significant evidence that private institutions have higher institutional median earnings than public institutions. This suggests that insitutional control may not be a strong predictor of postsecondary earnings, but other institutional characteristics may play a more significant role in determining student outcomes."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#multiple-linear-regression",
+    "href": "projects/college-scorecard/index.html#multiple-linear-regression",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Multiple Linear Regression",
+    "text": "Multiple Linear Regression\nFour regression specifications were estimated:\n\nFinancial model\nInstitutional model\nDemographic model\nFull model\n\nThe full regression model explained approximately 39.1% of the variation in institutional median earnings, with an adjusted R² of 0.387.\n\nModel Comparison\n\n\n\n\nTable 1: Comparison of Multiple Linear Regression Models\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nModel\nR-squared\nAdjusted R-squared\nAIC\nBIC\nObservations\n\n\n\n\nFull Model\n0.391\n0.387\n34384.6\n34449.0\n1585\n\n\nFinancial Model\n0.267\n0.266\n34663.1\n34689.9\n1585\n\n\nInstitutional Model\n0.260\n0.258\n34682.7\n34720.3\n1585\n\n\nDemographic Model\n0.289\n0.287\n34616.6\n34643.5\n1585\n\n\n\n\n\n\n\n\n\n\nRegression Coefficients\nThe following visualization displays estimated coefficients from the full regression model with 95% confidence intervals.\n\n\n\n\n\n\n\n\nFigure 3: Full Regression Model Coefficients with 95% Confidence Intervals\n\n\n\n\n\nAll coefficients were found statistically significant at the 5% level, except for the graduation rate and median student debt. The results suggest that institutional median earnings are positively associated with retention rates, institutional costs, and Pell Grant recipient rates, while negatively associated with enrollment size and the proportion of Black and Hispanic students."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#nonlinear-relationship-between-student-debt-and-earnings",
+    "href": "projects/college-scorecard/index.html#nonlinear-relationship-between-student-debt-and-earnings",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Nonlinear Relationship Between Student Debt and Earnings",
+    "text": "Nonlinear Relationship Between Student Debt and Earnings\nA nonlinear regression model was estimated to investigate whether median student debt had a nonlinear association with institutional median earnings. Using a quadratic term for median student debt, it found that the relationship between median student debt and institutional median earnings was statistically significant, indicating a nonlinear association, with the quadratic term having a p-value of 0.00285. However, the explanatory power of the nonlinear model was similar to the full linear regression model, with an adjusted R² of 0.39.\n\nAdjusted Debt-Earnings Relationship\n\n\n\n\n\n\n\n\nFigure 4: Adjusted Relationship Between Median Student Debt and Predicted Earnings\n\n\n\n\n\nThe curve illustrates that predicted institutional median earnings increase with median student debt up to a certain point (about $20,000), after which predicted earnings begin to decline. This suggests that while moderate levels of student debt may be associated with higher postsecondary earnings, excessive debt may have a negative impact on student outcomes."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#postestimation-predictions",
+    "href": "projects/college-scorecard/index.html#postestimation-predictions",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Postestimation Predictions",
+    "text": "Postestimation Predictions\nA postestimation prediction anlaysis was generated using the full linear regression model. This was to examine how predicted insitutional median earnings differ for two hypothetical institutions with contrasting institutional characteristics.\n\n\n\n\nTable 2: Predicted Earnings for Two Hypothetical Institutions\n\n\n\n\n\n\nScenario\nPredicted_Earnings\nStandard_Error\n\n\n\n\nLower-Performing Scenario\n$54,557\n$1,019\n\n\nHigher-Performing Scenario\n$75,230\n$784\n\n\n\n\n\n\n\n\nThe difference in predicted median earnings between the two scenarios was approximately $20,673. This suggests that institutional characteristics, as illustrated in the full regression model, can have a substantial impact on postsecondary earnings."
+  },
+  {
     "objectID": "projects/energy-burden/index.html",
     "href": "projects/energy-burden/index.html",
     "title": "Energy Burden in Monroe County, NY",
@@ -194,47 +236,5 @@
     "title": "Service",
     "section": "Community Involvement",
     "text": "Community Involvement\n\nFounding Executive Board Member, RIT/NTID Deaf Business Council — 2026-Present\nCurrently serving as a founding executive board member of the RIT/NTID Deaf Business Council, a student organization that aims to provide a safe and inclusive space for RIT/NTID Deaf and Hard of Hearing students who are interested in business. This organization aims to provide networking opportunities, programming, and events to support the professional development of Deaf and Hard of Hearing students who are interested in Business at RIT.\nExecutive Board Member, RIT/NTID Cross-Registered Student Advisory Board — 2024-2026\nServed in different roles for the RIT/NTID Cross-Registered Student Advisory Board, serving all Deaf and Hard of Hearing students enrolled in Bachleor’s and Master’s programs at RIT who recieve services from NTID. The advisory board is reponsible for creating a saafe and inclusive space for all DHH students to voice their concerns and provide feedback about their student experience at RIT. The board also provides events and programming to support the DHH student community at RIT.\nCross-Registered Senator, RIT Student Government - 2024-2025 Elected to serve as the Cross-Registered Senator for all Deaf and Hard of Hearing students enrolled in Bachleor’s and Master’s programs at RIT who recieve services from NTID. The senator is responsible for representing the student voice of the DHH student community at the Student Govenment meetings and commitees, advocating for the needs of the DHH student community, and providing feedback to RIT SG on how to improve the student experience for DHH students at RIT."
-  },
-  {
-    "objectID": "projects/college-scorecard/index.html#distribution-of-postsecondary-earnings",
-    "href": "projects/college-scorecard/index.html#distribution-of-postsecondary-earnings",
-    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
-    "section": "Distribution of Postsecondary Earnings",
-    "text": "Distribution of Postsecondary Earnings\nThe average institutional median earnings five years after graduation was $63,302. The following histogram illustrates the distribution of institutional median earnings across the analytical sample, indicating that most institutions have median earnings between $40,000 and $80,000.\n\n\n\n\n\n\n\n\nFigure 1: Distribution of Institutional Median Earnings Five Years After Graduation"
-  },
-  {
-    "objectID": "projects/college-scorecard/index.html#graduation-rates",
-    "href": "projects/college-scorecard/index.html#graduation-rates",
-    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
-    "section": "Graduation Rates",
-    "text": "Graduation Rates\nThe average graduation rate among U.S. bachelor’s-degree-granting institutions was 55.2%. A one-sample t-test was conducted to determine whether the average graduation rate differed significantly from a 60% benchmark. The test showed that the t-test statistic was -9.98 with a p-value of &lt;0.001.\nResults indicated that the average graduation rate was significantly below the comparison benchmark, suggesting that many institutions may need to implement strategies to improve student retention and completion rates."
-  },
-  {
-    "objectID": "projects/college-scorecard/index.html#public-versus-private-institutions",
-    "href": "projects/college-scorecard/index.html#public-versus-private-institutions",
-    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
-    "section": "Public Versus Private Institutions",
-    "text": "Public Versus Private Institutions\nAn independent two-sample t-test examined whether private institutions had higher institutional median earnings than public institutions. The boxplot illustrates the distribution of institutional median earnings by institutional control. The two-sample t-test had both types of private institutions combined into one category for comparison with public institutions.\n\n\n\n\n\n\n\n\nFigure 2: Institutional Median Earnings by Institutional Control\n\n\n\n\n\nResults indicate a p-value of 0.763 from the two-sided t-test. Findings show that there is no statistically significant evidence that private institutions have higher institutional median earnings than public institutions. This suggests that insitutional control may not be a strong predictor of postsecondary earnings, but other institutional characteristics may play a more significant role in determining student outcomes."
-  },
-  {
-    "objectID": "projects/college-scorecard/index.html#multiple-linear-regression",
-    "href": "projects/college-scorecard/index.html#multiple-linear-regression",
-    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
-    "section": "Multiple Linear Regression",
-    "text": "Multiple Linear Regression\nFour regression specifications were estimated:\n\nFinancial model\nInstitutional model\nDemographic model\nFull model\n\nThe full regression model explained approximately 39.1% of the variation in institutional median earnings, with an adjusted R² of 0.387.\n\nModel Comparison\n\n\n\n\nTable 1: Comparison of Multiple Linear Regression Models\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nModel\nR-squared\nAdjusted R-squared\nAIC\nBIC\nObservations\n\n\n\n\nFull Model\n0.391\n0.387\n34384.6\n34449.0\n1585\n\n\nFinancial Model\n0.267\n0.266\n34663.1\n34689.9\n1585\n\n\nInstitutional Model\n0.260\n0.258\n34682.7\n34720.3\n1585\n\n\nDemographic Model\n0.289\n0.287\n34616.6\n34643.5\n1585\n\n\n\n\n\n\n\n\n\n\nRegression Coefficients\nThe following visualization displays estimated coefficients from the full regression model with 95% confidence intervals.\n\n\n\n\n\n\n\n\nFigure 3: Full Regression Model Coefficients with 95% Confidence Intervals\n\n\n\n\n\nAll coefficients were found statistically significant at the 5% level, except for the graduation rate and median student debt. The results suggest that institutional median earnings are positively associated with retention rates, institutional costs, and Pell Grant recipient rates, while negatively associated with enrollment size and the proportion of Black and Hispanic students."
-  },
-  {
-    "objectID": "projects/college-scorecard/index.html#nonlinear-relationship-between-student-debt-and-earnings",
-    "href": "projects/college-scorecard/index.html#nonlinear-relationship-between-student-debt-and-earnings",
-    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
-    "section": "Nonlinear Relationship Between Student Debt and Earnings",
-    "text": "Nonlinear Relationship Between Student Debt and Earnings\nA nonlinear regression model was estimated to investigate whether median student debt had a nonlinear association with institutional median earnings. Using a quadratic term for median student debt, it found that the relationship between median student debt and institutional median earnings was statistically significant, indicating a nonlinear association, with the quadratic term having a p-value of 0.00285. However, the explanatory power of the nonlinear model was similar to the full linear regression model, with an adjusted R² of 0.39.\n\nAdjusted Debt-Earnings Relationship\n\n\n\n\n\n\n\n\nFigure 4: Adjusted Relationship Between Median Student Debt and Predicted Earnings\n\n\n\n\n\nThe curve illustrates that predicted institutional median earnings increase with median student debt up to a certain point (about $20,000), after which predicted earnings begin to decline. This suggests that while moderate levels of student debt may be associated with higher postsecondary earnings, excessive debt may have a negative impact on student outcomes."
-  },
-  {
-    "objectID": "projects/college-scorecard/index.html#postestimation-predictions",
-    "href": "projects/college-scorecard/index.html#postestimation-predictions",
-    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
-    "section": "Postestimation Predictions",
-    "text": "Postestimation Predictions\nA postestimation prediction anlaysis was generated using the full linear regression model. This was to examine how predicted insitutional median earnings differ for two hypothetical institutions with contrasting institutional characteristics.\n\n\n\n\nTable 2: Predicted Earnings for Two Hypothetical Institutions\n\n\n\n\n\n\nScenario\nPredicted_Earnings\nStandard_Error\n\n\n\n\nLower-Performing Scenario\n$54,557\n$1,019\n\n\nHigher-Performing Scenario\n$75,230\n$784\n\n\n\n\n\n\n\n\nThe difference in predicted median earnings between the two scenarios was approximately $20,673. This suggests that institutional characteristics, as illustrated in the full regression model, can have a substantial impact on postsecondary earnings."
   }
 ]
