@@ -7,156 +7,6 @@ execute:
   echo: false 
 ---
 
-# Project Overview 
-
-## Executive Summary 
-
-As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities. 
-This project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor's-degree-granting institutions. 
-
-## Methods and Tools 
-
-Data for this analysis was sourced from the U.S. Department of Education's College Scorecard, which provides comprehensive information on postsecondary institutions in the United States. The dataset includes variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year.
-
-##### *Tools*:  
-R, RStudio, tidyverse, ggplot2, broom
-
-##### *Methods*:
- Data Cleaning, Descriptive Statistics, Hypothesis Testing, Multiple Linear Regression, Nonlinear Regression, Model Diagnostics
-
-### Data Preparation
-
-All statistical analyses were conducted using R and RStudio. Data cleaning procedures included selecting relevant variables, renaming readability, and removing missing values, and converting variables. The analytic data set was filtered to only institutions that grant Bachelor's degree (1,946), however, after removing the missing observations, the final number of observations is 1,585, resulting in 368 removed observations. 
-
-### Data Analysis
- 
-Several statistical methods were employed to address the study's research questions. A one-sample t-test was determined whether the average graduation rate among U.S. bachelor's-degree-granting institutions differed from the national benchmark of 60% analyzed in Hanson's research [@HansonMelanie2026]. A two-samples t-test compared the median earnings five years between public and private institutions, using the institution_group variable (grouped both types of private institutions into one group). Multiple linear regression analysis was created to identify which institutional characteristics that best predict post-graduation median earnings. Several model specifications were estimated and compared using model fit statistics. Nonlinear regression analysis was subsequently estimated by including both median debt and a squared debt term to examine whether the relationship between student debt and median post secondary earnings exhibited diminishing returns. Finally, postestimation predictions were generated from the final regression model to provide hypothetical guesses for two mock institutions with different institutional characteristics. 
-
-##### *One-Sample T-Test*:
-
-Is the average graduation rate among U.S bachelor's degree institutions significantly different from 60%? 
-
-$$H_0: \mu = 0.60$$ $$H_a: \mu \neq 0.60$$
-
-##### *Two-Samples T-Test*:
-
-Do private institutions produce higher post-secondary earnings than public institutions?
-
-$$ H_0: \mu_{Private} = \mu_{Public}$$
-
-$$ H_A: \mu_{Private} > \mu_{Public}$$
-
-##### *Multiple Linear Regression*:
-
-Which institutional characteristics can be used to predict median earnings five years after graduation?
-
-The multiple linear regression equation can be explained by:
-
-$$
-\begin{aligned}
-\text{MedianEarnings}_i =\;& \beta_0
-+ \beta_1(\text{GraduationRate}_i) \\
-&+ \beta_2(\text{RetentionRate}_i) \\
-&+ \beta_3(\text{Debt}_i) \\
-&+ \beta_4(\text{Cost}_i) \\
-&+ \beta_5(\text{PellRate}_i) \\
-&+ \beta_6(\text{EnrollmentSize}_i) \\
-&+ \boldsymbol{\gamma}^{T}(\text{InstitutionType}_i) \\
-&+ \beta_7(\text{BlackShare}_i) \\
-&+ \beta_8(\text{HispanicShare}_i)
-+ \epsilon_i
-\end{aligned}
-$$
-
-$$H_0: \beta_1 = \beta_2 = \cdots = \beta_{8} = 0
-$$
-
-$$
-H_A: \text{At least one } \beta_j \neq 0
-$$
-
-##### *Nonlinear Modeling*:
-
-Does student debt have diminishing returns for post-secondary earnings among U.S. bachelor's-degree-granting institutions?
-
-The nonlinear modeling can be described in the equation below:
-
-$$
-\begin{aligned}
-\text{MedianEarnings}_i =\;& \beta_0
-+ \beta_1(\text{GraduationRate}_i) \\
-&+ \beta_2(\text{RetentionRate}_i) \\
-&+ \beta_3(\text{Debt}_i) \\
-&+ \beta_4(\text{Debt}_i^2) \\
-&+ \beta_5(\text{Cost}_i) \\
-&+ \beta_6(\text{PellRate}_i) \\
-&+ \beta_7(\text{EnrollmentSize}_i) \\
-&+ \boldsymbol{\gamma}^{T}(\text{InstitutionType}_i) \\
-&+ \beta_8(\text{BlackShare}_i) \\
-&+ \beta_9(\text{HispanicShare}_i)
-+ \epsilon_i
-\end{aligned}
-$$
-
-$$H_0: \beta_4 = 0 $$
-
-$$ H_A: \beta_4 \neq 0 $$
-
-# Results
-
-## Descriptive Statistics  
-
-This analysis included 1,585 U.S. bachelor's-degree-granting institution. Table A3 indicated an average graduation rate of 55% (SD = 0.19), retention rate of 75% (SD = 0.13), median institutional earnings of \$63,301.66 (SD = $15,812.52, and average cost of attendance of \$44,061. The distribution of median earnings five years after graduation is slightly right-skewed with most values cluster between \$40,000 and \$80,000. 
-
-## One-Sample T-Test
-
-A one-sample t-test revealed that the average graduation rate was significantly below the 60% national benchmark, t(1584) = -9.98, p > 0.001. 
-
-## Two Samples T-Test 
-
-A two-samples t-test indicated no significant evidence that private institutions had higher median earnings five years after graduation, t(1516) = 0.71, p = .763. 
-
-## Multiple Linear Regression Model 
-
-The model identified retention rates, cost of attendance, Pell Grant recipient rates, enrollment size, institutional type, and racial composition as statistically significant predictors of median earnings (p < 0.05). In the full regression model explained 39.1% of the variation in median earnings ($R^2$ = 0.391) and it is the strongest model out of three models created ($R^2_{adj}$ = .387). 
- 
-## Model Diagnostics 
-
-Model diagnostics were evaluated for model assumptions. Further visual inspections of the model diagnostic plots of the full regression model. The diagnostic plots revealed several assumption violations, suggesting heteroscedasticity, high leverage, and satisfying the normality requirement. These findings suggest that the full regression model does not fully satisfy the assumptions of ordinary least squares regression. 
-
-## Nonlinear Regression Modeling 
-
-The nonlinear regression model revealed a significant quadratic relationship between student debt and median earnings (p = 0.003), highlighting diminishing returns. However, the model slightly improved in Adjusted $R^2$ value (0.390), compared to the full linear regression model (0.0387). This suggests the limited additional explanatory power.  
-
-## Postestimation 
-
-The post estimation analysis predicted two hypothetical institutions with polarizing characteristics: \$54,557.38 (SE = \$1019.00) for the lower-performing institution and \$75,230.03 (\$783.56)for the higher performing institution, representing the difference of \$20,672.65. These findings highlight the relationship between institutional characteristics and predicted median post secondary earnings.
-
-# Discussion
-
-The findings highlight the importance of institutional and socioeconomic characteristics in analyzing the institutional performance with median earnings as the outcome variable. Accessing higher education continues to play a valuable role in securing economic and social mobility security, as well as career opportunities [@HansonMelanie2026;Haveman2006;@Yigiter2025]. Our findings suggest that institutional financial and socioeconomic characteristics are significantly associated with median earnings. In particular, institutions with higher rates of Pell Grant recipients were associated with lower median earnings, highlighting persistent socioeconomic barriers surrounding the access to resources, information, and opportunities. Additionally, retention rates are another important predictor of higher median earnings (p = 0.001), representing an increase of \$117 for each additional one-point percentage increase in retention rates, holding other variables constant significant relationship between retention rates and median earnings underscores the need to design institutional policies that support students in preserving college.  
-
-The average graduation rate among U.S. bachelor's-degree-granting institutions was 55.2%, which is significantly below the previous rate of 60%, suggesting that there are more challenges in completing degrees in the recent years. Lower graduation rates may indicate significant barriers in accessing higher education in the recent years. Although graduation rates were significantly associated with median earnings in the institutional model, however, graduation rates were no longer statistically significant in the full regression model after controlling for financial and demographic characteristics. One of the possible factors that could explain the lack of significance of graduation rates is the lack of support and community in completing degrees. @LynchLynch1998 emphasized the importance of diversity on campus with supporting students' academic achievement. Similarly, the two-samples t-test found no significant results between private and public institutions in completing a degree. The lack of significance suggests that more students and families are prioritizing the cost of attendance when picking colleges, highlighting the need of college affordability policies. 
-
-Moreover, our nonlinear model further advocate the need for college affordability policies. The model reveals the significant quadratic relationship between student debt and median earnings (p = 0.003), suggesting diminishing returns as median student debt increases. Nevertheless, the explanatory power ($R^2$ = 0.390) of the model represent the modest improvement from the linear model ($R^2$ = 0.387). This finding suggests that potential financial returns should be computed, alongside with student debt, when evaluating higher education institutions.  
-
-The full regression model's explanatory power ($R^2$), the strongest explanatory, suggests that combining financial, institutional, and demographic characteristics help to create a comprehensive understanding of median postsecondary earnings. This can be further supported by the postestimation model, which revealed a predicted difference of \$20,673 in median earnings when evaluating two hypothetical institutions with different characteristics. A modest difference like this one can support the need of evaluating multiple institutional factors when assessing student outcomes. For policymakers and higher education administrators, the findings underscore the gaps in existing policies and the critical importance of including socioeconomic and institutional resources when designing policies that promote educational equity and economic mobility. 
-
-Our findings have implications for higher education policy and institutional decision-making. A thorough evaluation of the institutional performance must expand beyond merely analyzing on graduation rates or institutional types. Ultimately, relying on the College Scorecard data can support evidence-based policies that support accountability, equal opportunities, and economic mobility.   
-
-# Limitations and Future Directions 
-
-The study has several limitations that can impact the robustness of statistical inference. First, missing data reduced the analytic dataset from 1,946 to 1,585 institutions. Our statistical analyses relied on institutional-level data, overlooking individual student outcomes. The reliability of statistical inference may be influenced due to heteroscedasticity, non-normal residuals, and potentially influential observations. Furthermore, the analysis relied on a single cross-sectional dataset, excluding any time-related changes in institutional characteristics and student outcomes. Future research should incorporate longitudinal data and include more academic-related observations, such as tutoring, faculty's credentials, and career-related resources availability. 
-
-# References
-
-<!-- References will auto-populate in the refs div below -->
-
-::: {#refs}
-:::
-
-# Appendix
-
 ```{r}
 #| include: false
 
@@ -272,67 +122,100 @@ analysis <- scorecard_clean %>%
 
 ```
  
-```{r} 
-#| echo: false 
-#| label: tbl-variable-description
-#| caption: "Variable Description Table"
 
-library(dplyr)
+# Project Overview 
 
-variable_desc <- tibble(
-  Variable = names(analysis),
-  Type = sapply(analysis, class)
-) %>%
-  mutate(
-    Description = case_when(
-      Variable == "med_earnings" ~ "Median earnings after graduation",
-      Variable == "graduation_rate" ~ "Graduation rate",
-      Variable == "retention_rate" ~ "Retention rate",
-      Variable == "debt" ~ "Median student debt",
-      Variable == "cost" ~ "Cost of attendance",
-      Variable == "pell_rate" ~ "Pell Grant recipient rate",
-      Variable == "enrollment_size" ~ "Enrollment size",
-      Variable == "institution_type" ~ "Institution type",
-      TRUE ~ "Demographic measure"
-    )
-  )
+## Executive Summary 
 
-kable(
-  variable_desc,
-  caption = "Variable Names and Data Types"
-)
-```
+As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities. 
+This project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor's-degree-granting institutions. 
 
-```{r}
-#| echo: false
-#| label: tbl-missing
-#| tbl-cap: "Missing Values by Variable"
+## Methods and Tools 
 
-missing_values_tbl <- scorecard_clean %>%
-    select(-institution_type) %>%
-  summarise(across(everything(), ~ sum(is.na(.)))) %>%
-  pivot_longer(
-    everything(),
-    names_to = "Variable",
-    values_to = "Missing"
-  ) %>%
-  mutate(
-    Percent_Missing = round(
-      Missing / nrow(scorecard_clean) * 100,
-      2
-    )
-  ) %>% 
-  filter(Missing > 0) %>%
-  arrange(desc(Missing))
+Data for this analysis was sourced from the U.S. Department of Education's College Scorecard, which provides comprehensive information on postsecondary institutions in the United States. The dataset includes variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year.
 
-missing_values_tbl %>%
-  kable(
-    col.names = c("Variable", "Missing", "Percent Missing (%)"),
-    align = c("l", "c", "c")
-  )
+##### *Tools*:  
+R, RStudio, tidyverse, ggplot2, broom
 
-```
+##### *Methods*:
+ Data Cleaning, Descriptive Statistics, Hypothesis Testing, Multiple Linear Regression, Nonlinear Regression, Model Diagnostics
 
+
+# Key Findings 
+
+## Key Findings
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .summary-card}
+::: {.card-body}
+
+### 1,585
+
+**Institutions Analyzed**
+
+U.S. bachelor's-degree-granting institutions
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .summary-card}
+::: {.card-body}
+
+### 55.2%
+
+**Average Graduation Rate**
+
+Compared with a 60% benchmark
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .summary-card}
+::: {.card-body}
+
+### $63,302
+
+**Average Institutional Median Earnings**
+
+Five years after graduation
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .summary-card}
+::: {.card-body}
+
+### 39.1%
+
+**Variation Explained**
+
+Full multiple regression model
+
+:::
+:::
+:::
+
+::::
+
+# Research Questions: 
+  - Is the average graduation rate among U.S. bachelor's-degree-granting institutions significantly different from 60%? 
+  - Do private institutions have higher median postsecondary earnings than public institutions? 
+  - Which institutional characteristics are associated with median earnings five years after graduation? 
+  - Is the relationship between median student debt and postsecondary earnings nonlinear? 
+
+# Results
+
+## Descriptive Statistics  
+
+This analysis included 1,585 U.S. bachelor's-degree-granting institution. Table A3 indicated an average graduation rate of 55% (SD = 0.19), retention rate of 75% (SD = 0.13), median institutional earnings of \$63,301.66 (SD = $15,812.52, and average cost of attendance of \$44,061. The distribution of median earnings five years after graduation is slightly right-skewed with most values cluster between \$40,000 and \$80,000.  
 
 ```{r}
 #| echo: false
@@ -355,7 +238,6 @@ kable(
   col.names = c("Variable", "Mean", "SD", "Min", "Max")
 )
 ```
-
 
 ```{r}
 #| echo: false 
@@ -390,7 +272,34 @@ ggplot(
   )
 ```
 
+## One-Sample T-Test
 
+A one-sample t-test revealed that the average graduation rate was significantly below the 60% national benchmark, t(1584) = -9.98, p > 0.001.  
+
+```{r}
+#| echo: false
+#| label: tbl-ttest-grad-rate
+#| tbl-cap: "One Sample T-Test Results"  
+
+grad_ttest <-t.test(analysis$graduation_rate, mu = 0.60, alternative = "two.sided")
+
+grad_ttest_tbl <- data.frame(
+  Mean = round(grad_ttest$estimate, 3),
+  Hypothesized_Mean = grad_ttest$null.value,
+  t = round(grad_ttest$statistic, 3),
+  df = round(grad_ttest$parameter, 0),
+  p = round(grad_ttest$p.value, 3)
+)
+
+knitr::kable(
+  grad_ttest_tbl,
+  caption = "Graduation Rates"
+)
+```
+
+## Two Samples T-Test 
+
+A two-samples t-test indicated no significant evidence that private institutions had higher median earnings five years after graduation, t(1516) = 0.71, p = .763.  
 
 ```{r}
 #| echo: false
@@ -424,27 +333,6 @@ ggplot(
 ```
 
 ```{r}
-#| echo: false
-#| label: tbl-ttest-grad-rate
-#| tbl-cap: "One Sample T-Test Results"  
-
-grad_ttest <-t.test(analysis$graduation_rate, mu = 0.60, alternative = "two.sided")
-
-grad_ttest_tbl <- data.frame(
-  Mean = round(grad_ttest$estimate, 3),
-  Hypothesized_Mean = grad_ttest$null.value,
-  t = round(grad_ttest$statistic, 3),
-  df = round(grad_ttest$parameter, 0),
-  p = round(grad_ttest$p.value, 3)
-)
-
-knitr::kable(
-  grad_ttest_tbl,
-  caption = "Graduation Rates"
-)
-```
-
-```{r}
 #| echo: false 
 #| label: tbl-ttest-earnings-type
 #| tbl-cap: "Two-Samples T-Test Results" 
@@ -470,6 +358,9 @@ knitr::kable(
 
 ```
 
+## Multiple Linear Regression Model 
+
+The model identified retention rates, cost of attendance, Pell Grant recipient rates, enrollment size, institutional type, and racial composition as statistically significant predictors of median earnings (p < 0.05). In the full regression model explained 39.1% of the variation in median earnings ($R^2$ = 0.391) and it is the strongest model out of three models created ($R^2_{adj}$ = .387). 
 
 ```{r}
 #| echo: false 
@@ -584,7 +475,10 @@ ggplot(coef_data,
   theme_minimal()
 
 ```
+ 
+## Model Diagnostics 
 
+Model diagnostics were evaluated for model assumptions. Further visual inspections of the model diagnostic plots of the full regression model. The diagnostic plots revealed several assumption violations, suggesting heteroscedasticity, high leverage, and satisfying the normality requirement. These findings suggest that the full regression model does not fully satisfy the assumptions of ordinary least squares regression. 
 
 ```{r}
 
@@ -642,6 +536,24 @@ ggplot(pred_data, aes(x = .fitted, y = .resid)) +
 
 ```
 
+```{r}
+#| label: fig-full-model-diagnostics
+#| fig-cap: "Full Regression Model Diagnostics"
+#| echo: false 
+
+
+# Select full regression model
+mlr_results <- model_results[["Full Model"]]
+
+par(mfrow = c(2, 2))
+plot(mlr_results)
+par(mfrow = c(1, 1))
+
+```
+
+## Nonlinear Regression Modeling 
+
+The nonlinear regression model revealed a significant quadratic relationship between student debt and median earnings (p = 0.003), highlighting diminishing returns. However, the model slightly improved in Adjusted $R^2$ value (0.390), compared to the full linear regression model (0.0387). This suggests the limited additional explanatory power. 
 
 ```{r}
 #| echo: false
@@ -677,20 +589,6 @@ knitr::kable(
 )
 ```
 
-```{r}
-#| label: fig-full-model-diagnostics
-#| fig-cap: "Full Regression Model Diagnostics"
-#| echo: false 
-
-
-# Select full regression model
-mlr_results <- model_results[["Full Model"]]
-
-par(mfrow = c(2, 2))
-plot(mlr_results)
-par(mfrow = c(1, 1))
-
-```
 
 ```{r}
 #| echo: false
@@ -745,6 +643,11 @@ ggplot(
   theme_minimal()
 ```
 
+
+## Postestimation 
+
+The post estimation analysis predicted two hypothetical institutions with polarizing characteristics: \$54,557.38 (SE = \$1019.00) for the lower-performing institution and \$75,230.03 (\$783.56)for the higher performing institution, representing the difference of \$20,672.65. These findings highlight the relationship between institutional characteristics and predicted median post secondary earnings.
+
 ```{r}
 #| echo: false
 #| label: tbl-postestimation
@@ -790,4 +693,21 @@ knitr::kable(
 )
 
 ```
+
+# Discussion
+
+The findings highlight the importance of institutional and socioeconomic characteristics in analyzing the institutional performance with median earnings as the outcome variable. Accessing higher education continues to play a valuable role in securing economic and social mobility security, as well as career opportunities [@HansonMelanie2026;Haveman2006;@Yigiter2025]. Our findings suggest that institutional financial and socioeconomic characteristics are significantly associated with median earnings. In particular, institutions with higher rates of Pell Grant recipients were associated with lower median earnings, highlighting persistent socioeconomic barriers surrounding the access to resources, information, and opportunities. Additionally, retention rates are another important predictor of higher median earnings (p = 0.001), representing an increase of \$117 for each additional one-point percentage increase in retention rates, holding other variables constant significant relationship between retention rates and median earnings underscores the need to design institutional policies that support students in preserving college.  
+
+The average graduation rate among U.S. bachelor's-degree-granting institutions was 55.2%, which is significantly below the previous rate of 60%, suggesting that there are more challenges in completing degrees in the recent years. Lower graduation rates may indicate significant barriers in accessing higher education in the recent years. Although graduation rates were significantly associated with median earnings in the institutional model, however, graduation rates were no longer statistically significant in the full regression model after controlling for financial and demographic characteristics. One of the possible factors that could explain the lack of significance of graduation rates is the lack of support and community in completing degrees. @LynchLynch1998 emphasized the importance of diversity on campus with supporting students' academic achievement. Similarly, the two-samples t-test found no significant results between private and public institutions in completing a degree. The lack of significance suggests that more students and families are prioritizing the cost of attendance when picking colleges, highlighting the need of college affordability policies. 
+
+Moreover, our nonlinear model further advocate the need for college affordability policies. The model reveals the significant quadratic relationship between student debt and median earnings (p = 0.003), suggesting diminishing returns as median student debt increases. Nevertheless, the explanatory power ($R^2$ = 0.390) of the model represent the modest improvement from the linear model ($R^2$ = 0.387). This finding suggests that potential financial returns should be computed, alongside with student debt, when evaluating higher education institutions.  
+
+The full regression model's explanatory power ($R^2$), the strongest explanatory, suggests that combining financial, institutional, and demographic characteristics help to create a comprehensive understanding of median postsecondary earnings. This can be further supported by the postestimation model, which revealed a predicted difference of \$20,673 in median earnings when evaluating two hypothetical institutions with different characteristics. A modest difference like this one can support the need of evaluating multiple institutional factors when assessing student outcomes. For policymakers and higher education administrators, the findings underscore the gaps in existing policies and the critical importance of including socioeconomic and institutional resources when designing policies that promote educational equity and economic mobility. 
+
+Our findings have implications for higher education policy and institutional decision-making. A thorough evaluation of the institutional performance must expand beyond merely analyzing on graduation rates or institutional types. Ultimately, relying on the College Scorecard data can support evidence-based policies that support accountability, equal opportunities, and economic mobility.   
+
+# Limitations and Future Directions 
+
+The study has several limitations that can impact the robustness of statistical inference. First, missing data reduced the analytic dataset from 1,946 to 1,585 institutions. Our statistical analyses relied on institutional-level data, overlooking individual student outcomes. The reliability of statistical inference may be influenced due to heteroscedasticity, non-normal residuals, and potentially influential observations. Furthermore, the analysis relied on a single cross-sectional dataset, excluding any time-related changes in institutional characteristics and student outcomes. Future research should incorporate longitudinal data and include more academic-related observations, such as tutoring, faculty's credentials, and career-related resources availability. 
+
 
