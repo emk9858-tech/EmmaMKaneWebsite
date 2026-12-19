@@ -2,9 +2,9 @@
   {
     "objectID": "projects/college-scorecard/index.html",
     "href": "projects/college-scorecard/index.html",
-    "title": "Predicting Postsecondary Earnings at U.S. Bachelor’s-Degree-Granting Institutions",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
     "section": "",
-    "text": "Higher education plays an important role in expanding career opportunities and supporting economic mobility. However, rising college costs and persistent socioeconomic inequalities raise important questions about how institutional characteristics relate to students’ educational and financial outcomes.\nThis project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor’s-degree-granting institutions.\nUsing data from the U.S. Department of Education’s College Scorecard, I analyzed 1,585 institutions through descriptive statistics, hypothesis testing, multiple linear regression, nonlinear regression, and postestimation predictions.\nThe findings highlight the importance of examining multiple institutional characteristics when evaluating postsecondary earnings.\n\n\n\n\n\n\n\n\nInstitutions Analyzed\nU.S. bachelor’s-degree-granting institutions\n\n\n\n\n\n\n\nAverage Graduation Rate\nCompared with a 60% benchmark\n\n\n\n\n\n\n\nAverage Institutional Median Earnings\nFive years after graduation\n\n\n\n\n\n\n\nVariation Explained\nFull multiple regression model"
+    "text": "This project investigates how institutional characteristics, college affordability, and socioeconomic factors relate to postsecondary earnings across U.S. bachelor’s-degree-granting institutions. Through quantitative analysis of College Scorecard data, the study explores disparities in institutional outcomes and highlights considerations for evidence-informed higher education policy and educational equity."
   },
   {
     "objectID": "projects/college-scorecard/index.html#executive-summary",
@@ -144,7 +144,7 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\nPredicting Postsecondary Earnings at U.S. Bachelor’s-Degree-Granting Institutions\n\n\n\nEducation Policy\n\nQuantitative Research\n\nRegression Analysis\n\nR Programming\n\n\n\nAn institutional-level analysis of postsecondary earnings using the U.S. College Scorecard.\n\n\n\nDec 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.\n\n\n\nEducation\n\nR Programming\n\nPublic Policy\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEnergy Burden in Monroe County, NY\n\n\n\nStatistical Analysis\n\nR Programming\n\nPublic Policy\n\n\n\nAn analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nText Analysis: CNN vs Wolf of Wall Street.\n\n\n\nText Analysis\n\nR Programming\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\nWhat Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.\n\n\n\nEducation\n\nR Programming\n\nPublic Policy\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEnergy Burden in Monroe County, NY\n\n\n\nStatistical Analysis\n\nR Programming\n\nPublic Policy\n\n\n\nAn analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nText Analysis: CNN vs Wolf of Wall Street.\n\n\n\nText Analysis\n\nR Programming\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "service/index.html",
@@ -166,5 +166,61 @@
     "title": "Service",
     "section": "Community Involvement",
     "text": "Community Involvement\n\nFounding Executive Board Member, RIT/NTID Deaf Business Council — 2026-Present\nCurrently serving as a founding executive board member of the RIT/NTID Deaf Business Council, a student organization that aims to provide a safe and inclusive space for RIT/NTID Deaf and Hard of Hearing students who are interested in business. This organization aims to provide networking opportunities, programming, and events to support the professional development of Deaf and Hard of Hearing students who are interested in Business at RIT.\nExecutive Board Member, RIT/NTID Cross-Registered Student Advisory Board — 2024-2026\nServed in different roles for the RIT/NTID Cross-Registered Student Advisory Board, serving all Deaf and Hard of Hearing students enrolled in Bachleor’s and Master’s programs at RIT who recieve services from NTID. The advisory board is reponsible for creating a saafe and inclusive space for all DHH students to voice their concerns and provide feedback about their student experience at RIT. The board also provides events and programming to support the DHH student community at RIT.\nCross-Registered Senator, RIT Student Government - 2024-2025 Elected to serve as the Cross-Registered Senator for all Deaf and Hard of Hearing students enrolled in Bachleor’s and Master’s programs at RIT who recieve services from NTID. The senator is responsible for representing the student voice of the DHH student community at the Student Govenment meetings and commitees, advocating for the needs of the DHH student community, and providing feedback to RIT SG on how to improve the student experience for DHH students at RIT."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#project-overview",
+    "href": "projects/college-scorecard/index.html#project-overview",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "",
+    "text": "This project investigates how institutional characteristics, college affordability, and socioeconomic factors relate to postsecondary earnings across U.S. bachelor’s-degree-granting institutions. Through quantitative analysis of College Scorecard data, the study explores disparities in institutional outcomes and highlights considerations for evidence-informed higher education policy and educational equity."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#descriptive-statistics",
+    "href": "projects/college-scorecard/index.html#descriptive-statistics",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Descriptive Statistics",
+    "text": "Descriptive Statistics\nThis analysis included 1,585 U.S. bachelor’s-degree-granting institution. Table A3 indicated an average graduation rate of 55% (SD = 0.19), retention rate of 75% (SD = 0.13), median institutional earnings of $63,301.66 (SD = $15,812.52, and average cost of attendance of $44,061. The distribution of median earnings five years after graduation is slightly right-skewed with most values cluster between $40,000 and $80,000.\n\n\n\n\nTable 1: Descriptive Statistics for Study Variables\n\n\n\n\n\n\nVariable\nMean\nSD\nMin\nMax\n\n\n\n\nasian_share\n0.05\n0.07\n0.00\n0.50\n\n\nblack_share\n0.15\n0.18\n0.00\n0.99\n\n\ncost\n44061.53\n20554.28\n6923.00\n95168.00\n\n\ndebt\n15049.19\n4179.05\n3500.00\n31750.00\n\n\nenrollment_size\n5370.16\n9951.01\n46.00\n163164.00\n\n\ngraduation_rate\n0.55\n0.19\n0.00\n1.00\n\n\nhispanic_share\n0.16\n0.17\n0.00\n1.00\n\n\nmed_earnings\n63301.66\n15812.52\n24734.00\n159005.00\n\n\npell_rate\n0.43\n0.16\n0.08\n1.00\n\n\nretention_rate\n0.75\n0.13\n0.00\n1.00\n\n\nwhite_share\n0.50\n0.23\n0.00\n0.92"
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#one-sample-t-test",
+    "href": "projects/college-scorecard/index.html#one-sample-t-test",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "One-Sample T-Test",
+    "text": "One-Sample T-Test\nA one-sample t-test revealed that the average graduation rate was significantly below the 60% national benchmark, t(1584) = -9.98, p &gt; 0.001."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#two-samples-t-test",
+    "href": "projects/college-scorecard/index.html#two-samples-t-test",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Two Samples T-Test",
+    "text": "Two Samples T-Test\nA two-samples t-test indicated no significant evidence that private institutions had higher median earnings five years after graduation, t(1516) = 0.71, p = .763."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#multiple-linear-regression-model",
+    "href": "projects/college-scorecard/index.html#multiple-linear-regression-model",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Multiple Linear Regression Model",
+    "text": "Multiple Linear Regression Model\nThe model identified retention rates, cost of attendance, Pell Grant recipient rates, enrollment size, institutional type, and racial composition as statistically significant predictors of median earnings (p &lt; 0.05). In the full regression model explained 39.1% of the variation in median earnings (\\(R^2\\) = 0.391) and it is the strongest model out of three models created (\\(R^2_{adj}\\) = .387)."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#model-diagnostics",
+    "href": "projects/college-scorecard/index.html#model-diagnostics",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Model Diagnostics",
+    "text": "Model Diagnostics\nModel diagnostics were evaluated for model assumptions. Further visual inspections of the model diagnostic plots of the full regression model. The diagnostic plots revealed several assumption violations, suggesting heteroscedasticity, high leverage, and satisfying the normality requirement. These findings suggest that the full regression model does not fully satisfy the assumptions of ordinary least squares regression."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#nonlinear-regression-modeling",
+    "href": "projects/college-scorecard/index.html#nonlinear-regression-modeling",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Nonlinear Regression Modeling",
+    "text": "Nonlinear Regression Modeling\nThe nonlinear regression model revealed a significant quadratic relationship between student debt and median earnings (p = 0.003), highlighting diminishing returns. However, the model slightly improved in Adjusted \\(R^2\\) value (0.390), compared to the full linear regression model (0.0387). This suggests the limited additional explanatory power."
+  },
+  {
+    "objectID": "projects/college-scorecard/index.html#postestimation",
+    "href": "projects/college-scorecard/index.html#postestimation",
+    "title": "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?",
+    "section": "Postestimation",
+    "text": "Postestimation\nThe post estimation analysis predicted two hypothetical institutions with polarizing characteristics: $54,557.38 (SE = $1019.00) for the lower-performing institution and $75,230.03 ($783.56)for the higher performing institution, representing the difference of $20,672.65. These findings highlight the relationship between institutional characteristics and predicted median post secondary earnings."
   }
 ]
