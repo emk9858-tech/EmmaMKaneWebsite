@@ -1,0 +1,14 @@
+---
+title: "What determines graduation rates in New York State?"
+date: "2026-12-17"
+image:
+description: "An analysis of institutional characteristics that influence graduation rates in New York State."
+categories: [Statistical Analysis, R Programming, Public Policy]
+execute:
+  echo: false
+---
+
+# Executive Summary 
+
+Graduation rates are often utilized as a measure of institutional effectiveness and student outcomes. This project investigates the factors that influence graduation rates in New York State, with a focus on institutional characteristics, such as student demographics, teachers and staff composition, and funding. 
+

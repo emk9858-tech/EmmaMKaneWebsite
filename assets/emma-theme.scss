@@ -382,3 +382,117 @@ hr {
   background: $primary-light;
   color: $secondary-dark;
 }
+
+// ============================================
+// PROJECT SUMMARY CARDS
+// College Scorecard Portfolio
+// ============================================
+
+.summary-card {
+  background-color: $card-bg;
+
+  border: 1px solid $border-color;
+  border-top: 4px solid $primary;
+
+  border-radius: 14px;
+
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  height: 100%;
+}
+
+
+// Hover effect
+
+.summary-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+
+// Card content
+
+.summary-card .card-body {
+  text-align: center;
+  padding: 24px 18px;
+}
+
+
+// Main statistics
+
+.summary-card .card-body h3 {
+  color: $primary;
+
+  font-size: 2rem;
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+
+  margin-top: 0;
+  margin-bottom: 12px;
+
+  border: none;
+  padding: 0;
+}
+
+
+// Statistic labels
+
+.summary-card .card-body strong {
+  display: block;
+
+  color: $secondary;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  margin-bottom: 8px;
+}
+
+
+// Supporting descriptions
+
+.summary-card .card-body p {
+  color: $secondary-dark;
+
+  font-size: 0.85rem;
+  line-height: 1.5;
+
+  margin-bottom: 0;
+}
+
+
+// Mobile responsiveness
+
+@media (max-width: 768px) {
+
+  .summary-card .card-body {
+    padding: 18px 14px;
+  }
+
+  .summary-card .card-body h3 {
+    font-size: 1.7rem;
+  }
+
+}
+
+
+// Reduced motion accessibility
+
+@media (prefers-reduced-motion: reduce) {
+
+  .summary-card {
+    transition: none;
+  }
+
+  .summary-card:hover {
+    transform: none;
+  }
+
+}

@@ -7,21 +7,22 @@ execute:
   echo: false 
 ---
 
-# Executive Summary
+# Project Overview 
 
-As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities.
+## Executive Summary 
 
-# Introduction
+As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities. 
+This project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor's-degree-granting institutions. 
 
-Employers have prioritized higher education credentials for hiring employees in higher-skilled professions. As a result, individuals with higher education are associated with greater economic mobility and more career opportunities [@JohnsonHans2018]. Not only does higher education ensures lifelong financial security, it also enables a higher level of social mobility as prior research has shown [@Haveman2006]. @Haveman2006 also emphasized the importance of the family's role in shaping students' access to social mobility and economic security; the socioeconomic status of the families is an important factor to consider in analyzing higher education institutions' performance in student outcomes. While higher education has been widely recognized as a key driver of individual success and societal well being, persistent structural barriers to access underscores the importance of higher education policies aimed at promoting equity and opportunity for all students [@JohnsonHans2018; @Haveman2006].
+## Methods and Tools 
 
-Such structural barriers can create a generational cycle of struggles and inequalities. The biggest known barrier to accessing to higher education is the rising costs of the cost of attendance. @HansonMelanie2026 found that the average costs of attending a public 4-year institution versus private institutions are dramatically different (about \$30,000, \$60,000, respectively). Overall costs have sharply increased in the recent years. The sharp increase in college costs has highlighted a significant barrier for many low-income families to preserve towards the degree completion, limiting their opportunities to economic mobility and security [@Lynch1998; @Haveman2006]. Albeit the financial huddle, students of lower social economic status still face additional barriers in preserving through coursework, due to the lack of support, access to resources, and social capital. @Yigiter2025 found a positive relationship between individual achievement and institution SES levels, which plays a significant role in predicting individual students' achievement in post secondary institutions. Lower SES students are more likely to struggle and experience barriers in accessing academic achievement in college settings. These findings highlight the importance of considering both financial and socioeconomic factors when examining higher education inequality, as disparities in resources and institutional characters can significantly influence students' ability to access, persist in, and successfully complete higher education.
+Data for this analysis was sourced from the U.S. Department of Education's College Scorecard, which provides comprehensive information on postsecondary institutions in the United States. The dataset includes variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year.
 
-# Methodology
+##### *Tools*:  
+R, RStudio, tidyverse, ggplot2, broom
 
-### Data Source
-
-The data set in this analysis is retrieved from the College Scorecard, maintained by the U.S. Department of Education. In this data set, it consists of institutional variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year. 
+##### *Methods*:
+ Data Cleaning, Descriptive Statistics, Hypothesis Testing, Multiple Linear Regression, Nonlinear Regression, Model Diagnostics
 
 ### Data Preparation
 
@@ -29,7 +30,7 @@ All statistical analyses were conducted using R and RStudio. Data cleaning proce
 
 ### Data Analysis
  
-Several statistical methods were employed to address the study's research questions. A one-sample t-test was determined whether the average graduation rate among U.S. bachelor's-degree-granting institutions differed from the national benchmark of 60%  analyzed in Hanson's research [@HansonMelanie2026]. A two-samples t-test compared the median earnings five years between public and private institutions, using the institution_group variable (grouped both types of private institutions into one group). Multiple linear regression analysis was created to identify which institutional characteristics that best predict post-graduation median earnings. Several model specifications were estimated and compared using model fit statistics. Nonlinear regression analysis was subsequently estimated by including both median debt and a squared debt term to examine whether the relationship between student debt and median post secondary earnings exhibited diminishing returns. Finally, postestimation predictions were generated from the final regression model to provide hypothetical guesses for two mock institutions with different institutional characteristics. 
+Several statistical methods were employed to address the study's research questions. A one-sample t-test was determined whether the average graduation rate among U.S. bachelor's-degree-granting institutions differed from the national benchmark of 60% analyzed in Hanson's research [@HansonMelanie2026]. A two-samples t-test compared the median earnings five years between public and private institutions, using the institution_group variable (grouped both types of private institutions into one group). Multiple linear regression analysis was created to identify which institutional characteristics that best predict post-graduation median earnings. Several model specifications were estimated and compared using model fit statistics. Nonlinear regression analysis was subsequently estimated by including both median debt and a squared debt term to examine whether the relationship between student debt and median post secondary earnings exhibited diminishing returns. Finally, postestimation predictions were generated from the final regression model to provide hypothetical guesses for two mock institutions with different institutional characteristics. 
 
 ##### *One-Sample T-Test*:
 
