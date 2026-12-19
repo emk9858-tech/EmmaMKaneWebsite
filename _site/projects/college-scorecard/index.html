@@ -193,8 +193,7 @@ ul.task-list li input[type="checkbox"] {
 <h1>Project Overview</h1>
 <section id="executive-summary" class="level2">
 <h2 class="anchored" data-anchor-id="executive-summary">Executive Summary</h2>
-<p>Higher education plays an important role in expanding career opportunities and supporting economic mobility. However, rising college costs and persistent socioeconomic inequalities raise important questions about how institutional characteristics relate to students’ educational and financial outcomes.</p>
-<p>This project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor’s-degree-granting institutions.</p>
+<p>As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities.</p>
 <p>Using data from the U.S. Department of Education’s College Scorecard, I analyzed <strong>1,585 institutions</strong> through descriptive statistics, hypothesis testing, multiple linear regression, nonlinear regression, and postestimation predictions.</p>
 <p>The findings highlight the importance of examining multiple institutional characteristics when evaluating postsecondary earnings.</p>
 </section>
@@ -247,20 +246,19 @@ ul.task-list li input[type="checkbox"] {
 <li><p>Do private institutions have higher institutional median earnings than public institutions?</p></li>
 <li><p>Which institutional characteristics are associated with median earnings five years after graduation?</p></li>
 <li><p>Does the relationship between median student debt and institutional median earnings exhibit a nonlinear pattern?</p></li>
+<li><p>How do predicted earnings differ for hypothetical institutions with contrasting institutional characteristics?</p></li>
 </ol>
 </section>
 <section id="data-and-methods" class="level1">
 <h1>Data and Methods</h1>
 <section id="data-source" class="level2">
 <h2 class="anchored" data-anchor-id="data-source">Data Source</h2>
-<p>The analysis uses the U.S. Department of Education’s College Scorecard dataset, which contains information about institutional characteristics, educational outcomes, affordability, student populations, and postsecondary earnings.</p>
-<p>The analytical sample was restricted to bachelor’s-degree-granting institutions.</p>
+<p>The analysis uses the U.S Department of Education’s College Scorecard dataset, which contains information about institutional characteristics, educational outcomes, affordability, student populations, and postsecondary earnings. This dataset was restricted to only inlude bachelor’s-degree-granting institutions and includes data from the most recent cohort of institutions.</p>
 </section>
 <section id="data-preparation" class="level2">
 <h2 class="anchored" data-anchor-id="data-preparation">Data Preparation</h2>
 <p>The initial sample contained <strong>1,946 institutions</strong>.</p>
-<p>After excluding observations with missing values, the final analytical sample included <strong>1,585 institutions</strong>, representing <strong>361 excluded observations</strong>.</p>
-<p>Data preparation included selecting relevant variables, converting variables into appropriate formats, recoding institutional control, and removing incomplete observations.</p>
+<p>After excluding observations with missing values, the final analytical sample included <strong>1,585 institutions</strong>, representing <strong>361 excluded observations</strong>. Data preparation included selecting relevant variables, converting variables into appropriate formats, recoding institutional control, and removing incomplete observations.</p>
 </section>
 <section id="analytical-methods" class="level2">
 <h2 class="anchored" data-anchor-id="analytical-methods">Analytical Methods</h2>
@@ -271,7 +269,6 @@ ul.task-list li input[type="checkbox"] {
 <li>Descriptive statistics</li>
 <li>Hypothesis testing</li>
 <li>Multiple linear regression</li>
-<li>Polynomial regression</li>
 <li>Regression diagnostics</li>
 <li>Model comparison</li>
 <li>Postestimation prediction</li>
@@ -282,8 +279,7 @@ ul.task-list li input[type="checkbox"] {
 <h1>Results</h1>
 <section id="distribution-of-postsecondary-earnings" class="level2">
 <h2 class="anchored" data-anchor-id="distribution-of-postsecondary-earnings">Distribution of Postsecondary Earnings</h2>
-<p>The average institutional median earnings five years after graduation was <strong>$63,302</strong>.</p>
-<p>The following histogram illustrates the distribution of institutional median earnings across the analytical sample.</p>
+<p>The average institutional median earnings five years after graduation was <strong>$63,302</strong>. The following histogram illustrates the distribution of institutional median earnings across the analytical sample, indicating that most institutions have median earnings between $40,000 and $80,000.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div id="fig-earnings-dist" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
@@ -301,15 +297,12 @@ Figure&nbsp;1: Distribution of Institutional Median Earnings Five Years After Gr
 </section>
 <section id="graduation-rates" class="level2">
 <h2 class="anchored" data-anchor-id="graduation-rates">Graduation Rates</h2>
-<p>A one-sample t-test examined whether the average institutional graduation rate differed from the selected 60% benchmark.</p>
-<p>The sample mean was <strong>55.2%</strong>.</p>
-<p>The test produced a t-statistic of <strong>-9.98</strong> and a p-value of <strong>&lt;0.001</strong>.</p>
-<p>The results indicate that the average graduation rate was significantly below the comparison benchmark.</p>
-<p>This cross-sectional comparison does not establish whether graduation rates have changed over time.</p>
+<p>The average graduation rate among U.S. bachelor’s-degree-granting institutions was <strong>55.2%</strong>. A one-sample t-test was conducted to determine whether the average graduation rate differed significantly from a 60% benchmark. The test showed that the t-test statistic was <strong>-9.98</strong> with a p-value of <strong>&lt;0.001</strong>.</p>
+<p>Results indicated that the average graduation rate was significantly below the comparison benchmark, suggesting that many institutions may need to implement strategies to improve student retention and completion rates.</p>
 </section>
 <section id="public-versus-private-institutions" class="level2">
 <h2 class="anchored" data-anchor-id="public-versus-private-institutions">Public Versus Private Institutions</h2>
-<p>An independent two-sample t-test examined whether private institutions had higher institutional median earnings than public institutions.</p>
+<p>An independent two-sample t-test examined whether private institutions had higher institutional median earnings than public institutions. The boxplot illustrates the distribution of institutional median earnings by institutional control. The two-sample t-test had both types of private institutions combined into one category for comparison with public institutions.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div id="fig-earnings-type" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
@@ -324,9 +317,7 @@ Figure&nbsp;2: Institutional Median Earnings by Institutional Control
 </div>
 </div>
 </div>
-<p>For hypothesis testing, private nonprofit and private for-profit institutions were combined into one private category.</p>
-<p>The one-sided t-test produced a p-value of <strong>0.763</strong>.</p>
-<p>The results did not provide statistically significant evidence that private institutions had higher institutional median earnings than public institutions.</p>
+<p>Results indicate a p-value of <strong>0.763</strong> from the two-sided t-test. Findings show that there is no statistically significant evidence that private institutions have higher institutional median earnings than public institutions. This suggests that insitutional control may not be a strong predictor of postsecondary earnings, but other institutional characteristics may play a more significant role in determining student outcomes.</p>
 </section>
 <section id="multiple-linear-regression" class="level2">
 <h2 class="anchored" data-anchor-id="multiple-linear-regression">Multiple Linear Regression</h2>
@@ -425,15 +416,12 @@ Figure&nbsp;3: Full Regression Model Coefficients with 95% Confidence Intervals
 </div>
 </div>
 </div>
-<p>Because predictors are measured in different units, coefficient magnitudes should not be directly compared without considering their measurement scales.</p>
+<p>All coefficients were found statistically significant at the 5% level, except for the graduation rate and median student debt. The results suggest that institutional median earnings are positively associated with retention rates, institutional costs, and Pell Grant recipient rates, while negatively associated with enrollment size and the proportion of Black and Hispanic students.</p>
 </section>
 </section>
 <section id="nonlinear-relationship-between-student-debt-and-earnings" class="level2">
 <h2 class="anchored" data-anchor-id="nonlinear-relationship-between-student-debt-and-earnings">Nonlinear Relationship Between Student Debt and Earnings</h2>
-<p>A polynomial regression model was estimated to investigate whether median student debt had a nonlinear association with institutional median earnings.</p>
-<p>The quadratic term had a p-value of <strong>0.00285</strong>.</p>
-<p>The nonlinear model achieved an adjusted R² of <strong>0.39</strong>, compared with <strong>0.387</strong> for the full linear model.</p>
-<p>Although the quadratic term was statistically significant, the improvement in explanatory power was modest.</p>
+<p>A nonlinear regression model was estimated to investigate whether median student debt had a nonlinear association with institutional median earnings. Using a quadratic term for median student debt, it found that the relationship between median student debt and institutional median earnings was statistically significant, indicating a nonlinear association, with the quadratic term having a p-value of <strong>0.00285</strong>. However, the explanatory power of the nonlinear model was similar to the full linear regression model, with an adjusted R² of <strong>0.39</strong>.</p>
 <section id="adjusted-debt-earnings-relationship" class="level3">
 <h3 class="anchored" data-anchor-id="adjusted-debt-earnings-relationship">Adjusted Debt-Earnings Relationship</h3>
 <div class="cell" data-layout-align="center">
@@ -450,13 +438,12 @@ Figure&nbsp;4: Adjusted Relationship Between Median Student Debt and Predicted E
 </div>
 </div>
 </div>
-<p>The curve represents adjusted model predictions rather than the unadjusted relationship between debt and earnings.</p>
+<p>The curve illustrates that predicted institutional median earnings increase with median student debt up to a certain point (about $20,000), after which predicted earnings begin to decline. This suggests that while moderate levels of student debt may be associated with higher postsecondary earnings, excessive debt may have a negative impact on student outcomes.</p>
 </section>
 </section>
 <section id="postestimation-predictions" class="level2">
 <h2 class="anchored" data-anchor-id="postestimation-predictions">Postestimation Predictions</h2>
-<p>Postestimation predictions were generated using the full linear regression model.</p>
-<p>Two hypothetical institutions were constructed with contrasting graduation rates, retention rates, debt, cost, Pell Grant recipient rates, enrollment sizes, and institutional control.</p>
+<p>A postestimation prediction anlaysis was generated using the full linear regression model. This was to examine how predicted insitutional median earnings differ for two hypothetical institutions with contrasting institutional characteristics.</p>
 <div class="cell">
 <div id="tbl-postestimation" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -491,8 +478,7 @@ Table&nbsp;2: Predicted Earnings for Two Hypothetical Institutions
 </figure>
 </div>
 </div>
-<p>The difference in predicted median earnings between the two scenarios was approximately <strong>$20,673</strong>.</p>
-<p>Because several institutional characteristics differ simultaneously, this difference cannot be attributed to any single predictor.</p>
+<p>The difference in predicted median earnings between the two scenarios was approximately <strong>$20,673</strong>. This suggests that institutional characteristics, as illustrated in the full regression model, can have a substantial impact on postsecondary earnings.</p>
 
 
 </section>
