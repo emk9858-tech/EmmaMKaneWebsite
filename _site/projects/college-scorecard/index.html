@@ -25,26 +25,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -63,7 +44,7 @@ div.csl-indent {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-9cf3b44b1f02681f7f38a826832367d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-9c7e51237683bd8a9d2fd64cc00e6ce5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -216,321 +197,88 @@ window.Quarto = {
 </header>
 
 
-<section id="executive-summary" class="level1">
-<h1>Executive Summary</h1>
-<p>As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities.</p>
+<section id="project-overview" class="level1">
+<h1>Project Overview</h1>
+<section id="executive-summary" class="level2">
+<h2 class="anchored" data-anchor-id="executive-summary">Executive Summary</h2>
+<p>As the demand for jobs requiring higher education continues to grow, obtaining a college degree has become essential for career opportunities and financial stability. Students and families face the dilemma of choosing a college or university and managing the rising costs of attending a college. The College Scorecard, developed by the U.S. Department of Education, serves as a valuable resource that informs higher education administrators, policymakers, students, and families in making informed decisions. Higher education administrators can use this data to understand what institutional characteristics predictors of median earnings post-graduation are. While students and families can use this data to guide their decisions of choosing a right fit that ensures their post-secondary success and future career opportunities. This project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor’s-degree-granting institutions.</p>
 </section>
-<section id="introduction" class="level1">
-<h1>Introduction</h1>
-<p>Employers have prioritized higher education credentials for hiring employees in higher-skilled professions. As a result, individuals with higher education are associated with greater economic mobility and more career opportunities <span class="citation" data-cites="JohnsonHans2018">[@JohnsonHans2018]</span>. Not only does higher education ensures lifelong financial security, it also enables a higher level of social mobility as prior research has shown <span class="citation" data-cites="Haveman2006">[@Haveman2006]</span>. <span class="citation" data-cites="Haveman2006">@Haveman2006</span> also emphasized the importance of the family’s role in shaping students’ access to social mobility and economic security; the socioeconomic status of the families is an important factor to consider in analyzing higher education institutions’ performance in student outcomes. While higher education has been widely recognized as a key driver of individual success and societal well being, persistent structural barriers to access underscores the importance of higher education policies aimed at promoting equity and opportunity for all students <span class="citation" data-cites="JohnsonHans2018 Haveman2006">[@JohnsonHans2018; @Haveman2006]</span>.</p>
-<p>Such structural barriers can create a generational cycle of struggles and inequalities. The biggest known barrier to accessing to higher education is the rising costs of the cost of attendance. <span class="citation" data-cites="HansonMelanie2026">@HansonMelanie2026</span> found that the average costs of attending a public 4-year institution versus private institutions are dramatically different (about $30,000, $60,000, respectively). Overall costs have sharply increased in the recent years. The sharp increase in college costs has highlighted a significant barrier for many low-income families to preserve towards the degree completion, limiting their opportunities to economic mobility and security <span class="citation" data-cites="Lynch1998 Haveman2006">[@Lynch1998; @Haveman2006]</span>. Albeit the financial huddle, students of lower social economic status still face additional barriers in preserving through coursework, due to the lack of support, access to resources, and social capital. <span class="citation" data-cites="Yigiter2025">@Yigiter2025</span> found a positive relationship between individual achievement and institution SES levels, which plays a significant role in predicting individual students’ achievement in post secondary institutions. Lower SES students are more likely to struggle and experience barriers in accessing academic achievement in college settings. These findings highlight the importance of considering both financial and socioeconomic factors when examining higher education inequality, as disparities in resources and institutional characters can significantly influence students’ ability to access, persist in, and successfully complete higher education.</p>
+<section id="methods-and-tools" class="level2">
+<h2 class="anchored" data-anchor-id="methods-and-tools">Methods and Tools</h2>
+<p>Data for this analysis was sourced from the U.S. Department of Education’s College Scorecard, which provides comprehensive information on postsecondary institutions in the United States. The dataset includes variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year.</p>
+<section id="tools" class="level5">
+<h5 class="anchored" data-anchor-id="tools"><em>Tools</em>:</h5>
+<p>R, RStudio, tidyverse, ggplot2, broom</p>
 </section>
-<section id="methodology" class="level1">
-<h1>Methodology</h1>
-<section id="data-source" class="level3">
-<h3 class="anchored" data-anchor-id="data-source">Data Source</h3>
-<p>The data set in this analysis is retrieved from the College Scorecard, maintained by the U.S. Department of Education. In this data set, it consists of institutional variables such as graduation rates, student debt, median earnings five years after graduation, student populations, and cost of attendance for the 2025-2026 academic year.</p>
-</section>
-<section id="data-preparation" class="level3">
-<h3 class="anchored" data-anchor-id="data-preparation">Data Preparation</h3>
-<p>All statistical analyses were conducted using R and RStudio. Data cleaning procedures included selecting relevant variables, renaming readability, and removing missing values, and converting variables. The analytic data set was filtered to only institutions that grant Bachelor’s degree (1,946), however, after removing the missing observations, the final number of observations is 1,585, resulting in 368 removed observations.</p>
-</section>
-<section id="data-analysis" class="level3">
-<h3 class="anchored" data-anchor-id="data-analysis">Data Analysis</h3>
-<p>Several statistical methods were employed to address the study’s research questions. A one-sample t-test was determined whether the average graduation rate among U.S. bachelor’s-degree-granting institutions differed from the national benchmark of 60% analyzed in Hanson’s research <span class="citation" data-cites="HansonMelanie2026">[@HansonMelanie2026]</span>. A two-samples t-test compared the median earnings five years between public and private institutions, using the institution_group variable (grouped both types of private institutions into one group). Multiple linear regression analysis was created to identify which institutional characteristics that best predict post-graduation median earnings. Several model specifications were estimated and compared using model fit statistics. Nonlinear regression analysis was subsequently estimated by including both median debt and a squared debt term to examine whether the relationship between student debt and median post secondary earnings exhibited diminishing returns. Finally, postestimation predictions were generated from the final regression model to provide hypothetical guesses for two mock institutions with different institutional characteristics.</p>
-<section id="one-sample-t-test" class="level5">
-<h5 class="anchored" data-anchor-id="one-sample-t-test"><em>One-Sample T-Test</em>:</h5>
-<p>Is the average graduation rate among U.S bachelor’s degree institutions significantly different from 60%?</p>
-<p><span class="math display">\[H_0: \mu = 0.60\]</span> <span class="math display">\[H_a: \mu \neq 0.60\]</span></p>
-</section>
-<section id="two-samples-t-test" class="level5">
-<h5 class="anchored" data-anchor-id="two-samples-t-test"><em>Two-Samples T-Test</em>:</h5>
-<p>Do private institutions produce higher post-secondary earnings than public institutions?</p>
-<p><span class="math display">\[ H_0: \mu_{Private} = \mu_{Public}\]</span></p>
-<p><span class="math display">\[ H_A: \mu_{Private} &gt; \mu_{Public}\]</span></p>
-</section>
-<section id="multiple-linear-regression" class="level5">
-<h5 class="anchored" data-anchor-id="multiple-linear-regression"><em>Multiple Linear Regression</em>:</h5>
-<p>Which institutional characteristics can be used to predict median earnings five years after graduation?</p>
-<p>The multiple linear regression equation can be explained by:</p>
-<p><span class="math display">\[
-\begin{aligned}
-\text{MedianEarnings}_i =\;&amp; \beta_0
-+ \beta_1(\text{GraduationRate}_i) \\
-&amp;+ \beta_2(\text{RetentionRate}_i) \\
-&amp;+ \beta_3(\text{Debt}_i) \\
-&amp;+ \beta_4(\text{Cost}_i) \\
-&amp;+ \beta_5(\text{PellRate}_i) \\
-&amp;+ \beta_6(\text{EnrollmentSize}_i) \\
-&amp;+ \boldsymbol{\gamma}^{T}(\text{InstitutionType}_i) \\
-&amp;+ \beta_7(\text{BlackShare}_i) \\
-&amp;+ \beta_8(\text{HispanicShare}_i)
-+ \epsilon_i
-\end{aligned}
-\]</span></p>
-<p><span class="math display">\[H_0: \beta_1 = \beta_2 = \cdots = \beta_{8} = 0
-\]</span></p>
-<p><span class="math display">\[
-H_A: \text{At least one } \beta_j \neq 0
-\]</span></p>
-</section>
-<section id="nonlinear-modeling" class="level5">
-<h5 class="anchored" data-anchor-id="nonlinear-modeling"><em>Nonlinear Modeling</em>:</h5>
-<p>Does student debt have diminishing returns for post-secondary earnings among U.S. bachelor’s-degree-granting institutions?</p>
-<p>The nonlinear modeling can be described in the equation below:</p>
-<p><span class="math display">\[
-\begin{aligned}
-\text{MedianEarnings}_i =\;&amp; \beta_0
-+ \beta_1(\text{GraduationRate}_i) \\
-&amp;+ \beta_2(\text{RetentionRate}_i) \\
-&amp;+ \beta_3(\text{Debt}_i) \\
-&amp;+ \beta_4(\text{Debt}_i^2) \\
-&amp;+ \beta_5(\text{Cost}_i) \\
-&amp;+ \beta_6(\text{PellRate}_i) \\
-&amp;+ \beta_7(\text{EnrollmentSize}_i) \\
-&amp;+ \boldsymbol{\gamma}^{T}(\text{InstitutionType}_i) \\
-&amp;+ \beta_8(\text{BlackShare}_i) \\
-&amp;+ \beta_9(\text{HispanicShare}_i)
-+ \epsilon_i
-\end{aligned}
-\]</span></p>
-<p><span class="math display">\[H_0: \beta_4 = 0 \]</span></p>
-<p><span class="math display">\[ H_A: \beta_4 \neq 0 \]</span> # Results</p>
+<section id="methods" class="level5">
+<h5 class="anchored" data-anchor-id="methods"><em>Methods</em>:</h5>
+<p>Data Cleaning, Descriptive Statistics, Hypothesis Testing, Multiple Linear Regression, Nonlinear Regression, Model Diagnostics</p>
 </section>
 </section>
+</section>
+<section id="key-findings" class="level1">
+<h1>Key Findings</h1>
+<section id="key-findings-1" class="level2">
+<h2 class="anchored" data-anchor-id="key-findings-1">Key Findings</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-3">
+<div class="card summary-card">
+<section id="section" class="level3 card-body">
+<h3 class="anchored" data-anchor-id="section">1,585</h3>
+<p><strong>Institutions Analyzed</strong></p>
+<p>U.S. bachelor’s-degree-granting institutions</p>
+</section>
+</div>
+</div>
+<div class="g-col-12 g-col-md-3">
+<div class="card summary-card">
+<section id="section-1" class="level3 card-body">
+<h3 class="anchored" data-anchor-id="section-1">55.2%</h3>
+<p><strong>Average Graduation Rate</strong></p>
+<p>Compared with a 60% benchmark</p>
+</section>
+</div>
+</div>
+<div class="g-col-12 g-col-md-3">
+<div class="card summary-card">
+<section id="section-2" class="level3 card-body">
+<h3 class="anchored" data-anchor-id="section-2">$63,302</h3>
+<p><strong>Average Institutional Median Earnings</strong></p>
+<p>Five years after graduation</p>
+</section>
+</div>
+</div>
+<div class="g-col-12 g-col-md-3">
+<div class="card summary-card">
+<section id="section-3" class="level3 card-body">
+<h3 class="anchored" data-anchor-id="section-3">39.1%</h3>
+<p><strong>Variation Explained</strong></p>
+<p>Full multiple regression model</p>
+</section>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="research-questions" class="level1">
+<h1>Research Questions:</h1>
+<ul>
+<li>Is the average graduation rate among U.S. bachelor’s-degree-granting institutions significantly different from 60%?</li>
+<li>Do private institutions have higher median postsecondary earnings than public institutions?</li>
+<li>Which institutional characteristics are associated with median earnings five years after graduation?</li>
+<li>Is the relationship between median student debt and postsecondary earnings nonlinear?</li>
+</ul>
+</section>
+<section id="results" class="level1">
+<h1>Results</h1>
 <section id="descriptive-statistics" class="level2">
 <h2 class="anchored" data-anchor-id="descriptive-statistics">Descriptive Statistics</h2>
 <p>This analysis included 1,585 U.S. bachelor’s-degree-granting institution. Table A3 indicated an average graduation rate of 55% (SD = 0.19), retention rate of 75% (SD = 0.13), median institutional earnings of $63,301.66 (SD = $15,812.52, and average cost of attendance of $44,061. The distribution of median earnings five years after graduation is slightly right-skewed with most values cluster between $40,000 and $80,000.</p>
-</section>
-<section id="one-sample-t-test-1" class="level2">
-<h2 class="anchored" data-anchor-id="one-sample-t-test-1">One-Sample T-Test</h2>
-<p>A one-sample t-test revealed that the average graduation rate was significantly below the 60% national benchmark, t(1584) = -9.98, p &gt; 0.001.</p>
-</section>
-<section id="two-samples-t-test-1" class="level2">
-<h2 class="anchored" data-anchor-id="two-samples-t-test-1">Two Samples T-Test</h2>
-<p>A two-samples t-test indicated no significant evidence that private institutions had higher median earnings five years after graduation, t(1516) = 0.71, p = .763.</p>
-</section>
-<section id="multiple-linear-regression-model" class="level2">
-<h2 class="anchored" data-anchor-id="multiple-linear-regression-model">Multiple Linear Regression Model</h2>
-<p>The model identified retention rates, cost of attendance, Pell Grant recipient rates, enrollment size, institutional type, and racial composition as statistically significant predictors of median earnings (p &lt; 0.05). In the full regression model explained 39.1% of the variation in median earnings (<span class="math inline">\(R^2\)</span> = 0.391) and it is the strongest model out of three models created (<span class="math inline">\(R^2_{adj}\)</span> = .387).</p>
-</section>
-<section id="model-diagnostics" class="level2">
-<h2 class="anchored" data-anchor-id="model-diagnostics">Model Diagnostics</h2>
-<p>Model diagnostics were evaluated for model assumptions. Further visual inspections of the model diagnostic plots of the full regression model. The diagnostic plots revealed several assumption violations, suggesting heteroscedasticity, high leverage, and satisfying the normality requirement. These findings suggest that the full regression model does not fully satisfy the assumptions of ordinary least squares regression.</p>
-</section>
-<section id="nonlinear-regression-modeling" class="level2">
-<h2 class="anchored" data-anchor-id="nonlinear-regression-modeling">Nonlinear Regression Modeling</h2>
-<p>The nonlinear regression model revealed a significant quadratic relationship between student debt and median earnings (p = 0.003), highlighting diminishing returns. However, the model slightly improved in Adjusted <span class="math inline">\(R^2\)</span> value (0.390), compared to the full linear regression model (0.0387). This suggests the limited additional explanatory power.</p>
-</section>
-<section id="postestimation" class="level2">
-<h2 class="anchored" data-anchor-id="postestimation">Postestimation</h2>
-<p>The post estimation analysis predicted two hypothetical institutions with polarizing characteristics: $54,557.38 (SE = $1019.00) for the lower-performing institution and $75,230.03 ($783.56)for the higher performing institution, representing the difference of $20,672.65. These findings highlight the relationship between institutional characteristics and predicted median post secondary earnings.</p>
-</section>
-</section>
-<section id="discussion" class="level1">
-<h1>Discussion</h1>
-<p>The findings highlight the importance of institutional and socioeconomic characteristics in analyzing the institutional performance with median earnings as the outcome variable. Accessing higher education continues to play a valuable role in securing economic and social mobility security, as well as career opportunities [<span class="citation" data-cites="HansonMelanie2026">@HansonMelanie2026</span>;Haveman2006;<span class="citation" data-cites="Yigiter2025">@Yigiter2025</span>]. Our findings suggest that institutional financial and socioeconomic characteristics are significantly associated with median earnings. In particular, institutions with higher rates of Pell Grant recipients were associated with lower median earnings, highlighting persistent socioeconomic barriers surrounding the access to resources, information, and opportunities. Additionally, retention rates are another important predictor of higher median earnings (p = 0.001), representing an increase of $117 for each additional one-point percentage increase in retention rates, holding other variables constant significant relationship between retention rates and median earnings underscores the need to design institutional policies that support students in preserving college.</p>
-<p>The average graduation rate among U.S. bachelor’s-degree-granting institutions was 55.2%, which is significantly below the previous rate of 60%, suggesting that there are more challenges in completing degrees in the recent years. Lower graduation rates may indicate significant barriers in accessing higher education in the recent years. Although graduation rates were significantly associated with median earnings in the institutional model, however, graduation rates were no longer statistically significant in the full regression model after controlling for financial and demographic characteristics. One of the possible factors that could explain the lack of significance of graduation rates is the lack of support and community in completing degrees. <span class="citation" data-cites="LynchLynch1998">@LynchLynch1998</span> emphasized the importance of diversity on campus with supporting students’ academic achievement. Similarly, the two-samples t-test found no significant results between private and public institutions in completing a degree. The lack of significance suggests that more students and families are prioritizing the cost of attendance when picking colleges, highlighting the need of college affordability policies.</p>
-<p>Moreover, our nonlinear model further advocate the need for college affordability policies. The model reveals the significant quadratic relationship between student debt and median earnings (p = 0.003), suggesting diminishing returns as median student debt increases. Nevertheless, the explanatory power (<span class="math inline">\(R^2\)</span> = 0.390) of the model represent the modest improvement from the linear model (<span class="math inline">\(R^2\)</span> = 0.387). This finding suggests that potential financial returns should be computed, alongside with student debt, when evaluating higher education institutions.</p>
-<p>The full regression model’s explanatory power (<span class="math inline">\(R^2\)</span>), the strongest explanatory, suggests that combining financial, institutional, and demographic characteristics help to create a comprehensive understanding of median postsecondary earnings. This can be further supported by the postestimation model, which revealed a predicted difference of $20,673 in median earnings when evaluating two hypothetical institutions with different characteristics. A modest difference like this one can support the need of evaluating multiple institutional factors when assessing student outcomes. For policymakers and higher education administrators, the findings underscore the gaps in existing policies and the critical importance of including socioeconomic and institutional resources when designing policies that promote educational equity and economic mobility.</p>
-<p>Our findings have implications for higher education policy and institutional decision-making. A thorough evaluation of the institutional performance must expand beyond merely analyzing on graduation rates or institutional types. Ultimately, relying on the College Scorecard data can support evidence-based policies that support accountability, equal opportunities, and economic mobility.</p>
-</section>
-<section id="limitations-and-future-directions" class="level1">
-<h1>Limitations and Future Directions</h1>
-<p>The study has several limitations that can impact the robustness of statistical inference. First, missing data reduced the analytic dataset from 1,946 to 1,585 institutions. Our statistical analyses relied on institutional-level data, overlooking individual student outcomes. The reliability of statistical inference may be influenced due to heteroscedasticity, non-normal residuals, and potentially influential observations. Furthermore, the analysis relied on a single cross-sectional dataset, excluding any time-related changes in institutional characteristics and student outcomes. Future research should incorporate longitudinal data and include more academic-related observations, such as tutoring, faculty’s credentials, and career-related resources availability.</p>
-</section>
-<section id="references" class="level1">
-<h1>References</h1>
-<!-- References will auto-populate in the refs div below -->
-<div id="refs" role="list">
-
-</div>
-</section>
-<section id="appendix" class="level1">
-<h1>Appendix</h1>
-<div class="cell" data-caption="Variable Description Table">
-<div id="tbl-variable-description" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-caption="Variable Description Table">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-variable-description-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1: Variable Names and Data Types
-</figcaption>
-<div aria-describedby="tbl-variable-description-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="cell-output-display">
-<table class="cell caption-top table table-sm table-striped small">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Variable</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">UNITID</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">character</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">med_earnings</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Median earnings after graduation</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">graduation_rate</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Graduation rate</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">retention_rate</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Retention rate</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">debt</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Median student debt</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">pell_rate</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Pell Grant recipient rate</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">cost</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Cost of attendance</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">institution_type</td>
-<td style="text-align: left;">factor</td>
-<td style="text-align: left;">Institution type</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">enrollment_size</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Enrollment size</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">white_share</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">black_share</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">hispanic_share</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">asian_share</td>
-<td style="text-align: left;">numeric</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">institution_group</td>
-<td style="text-align: left;">factor</td>
-<td style="text-align: left;">Demographic measure</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</figure>
-</div>
-</div>
-<div class="cell">
-<div id="tbl-missing" class="cell quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-missing-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;2: Missing Values by Variable
-</figcaption>
-<div aria-describedby="tbl-missing-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="cell-output-display">
-<table class="cell caption-top table table-sm table-striped small">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Variable</th>
-<th style="text-align: center;">Missing</th>
-<th style="text-align: center;">Percent Missing (%)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">med_earnings</td>
-<td style="text-align: center;">188</td>
-<td style="text-align: center;">9.66</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">cost</td>
-<td style="text-align: center;">178</td>
-<td style="text-align: center;">9.15</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">debt</td>
-<td style="text-align: center;">171</td>
-<td style="text-align: center;">8.79</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">graduation_rate</td>
-<td style="text-align: center;">152</td>
-<td style="text-align: center;">7.81</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">retention_rate</td>
-<td style="text-align: center;">142</td>
-<td style="text-align: center;">7.30</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">pell_rate</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;">0.46</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">enrollment_size</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;">0.46</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">white_share</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;">0.46</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">black_share</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;">0.46</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">hispanic_share</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;">0.46</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">asian_share</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;">0.46</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</figure>
-</div>
-</div>
 <div class="cell">
 <div id="tbl-variable-summary" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-variable-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;3: Descriptive Statistics for Study Variables
+Table&nbsp;1: Descriptive Statistics for Study Variables
 </figcaption>
 <div aria-describedby="tbl-variable-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -643,25 +391,15 @@ Figure&nbsp;1: Distribution of Median Earnings Five Years After Graduation
 </div>
 </div>
 </div>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div id="fig-grad-rate" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-grad-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="index_files/figure-html/fig-grad-rate-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Boxplot of Median Earnings by Institutional Type"><img src="index_files/figure-html/fig-grad-rate-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="480"></a>
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-grad-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Boxplot of Median Earnings by Institutional Type
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
+</section>
+<section id="one-sample-t-test" class="level2">
+<h2 class="anchored" data-anchor-id="one-sample-t-test">One-Sample T-Test</h2>
+<p>A one-sample t-test revealed that the average graduation rate was significantly below the 60% national benchmark, t(1584) = -9.98, p &gt; 0.001.</p>
 <div class="cell">
 <div id="tbl-ttest-grad-rate" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ttest-grad-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4: One Sample T-Test Results
+Table&nbsp;2: One Sample T-Test Results
 </figcaption>
 <div aria-describedby="tbl-ttest-grad-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -693,11 +431,29 @@ Table&nbsp;4: One Sample T-Test Results
 </figure>
 </div>
 </div>
+</section>
+<section id="two-samples-t-test" class="level2">
+<h2 class="anchored" data-anchor-id="two-samples-t-test">Two Samples T-Test</h2>
+<p>A two-samples t-test indicated no significant evidence that private institutions had higher median earnings five years after graduation, t(1516) = 0.71, p = .763.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-grad-rate" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-grad-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="index_files/figure-html/fig-grad-rate-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Boxplot of Median Earnings by Institutional Type"><img src="index_files/figure-html/fig-grad-rate-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="480"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-grad-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Boxplot of Median Earnings by Institutional Type
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
 <div class="cell">
 <div id="tbl-ttest-earnings-type" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ttest-earnings-type-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;5: Two-Samples T-Test Results
+Table&nbsp;3: Two-Samples T-Test Results
 </figcaption>
 <div aria-describedby="tbl-ttest-earnings-type-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -729,11 +485,15 @@ Table&nbsp;5: Two-Samples T-Test Results
 </figure>
 </div>
 </div>
+</section>
+<section id="multiple-linear-regression-model" class="level2">
+<h2 class="anchored" data-anchor-id="multiple-linear-regression-model">Multiple Linear Regression Model</h2>
+<p>The model identified retention rates, cost of attendance, Pell Grant recipient rates, enrollment size, institutional type, and racial composition as statistically significant predictors of median earnings (p &lt; 0.05). In the full regression model explained 39.1% of the variation in median earnings (<span class="math inline">\(R^2\)</span> = 0.391) and it is the strongest model out of three models created (<span class="math inline">\(R^2_{adj}\)</span> = .387).</p>
 <div class="cell">
 <div id="tbl-mlr-results" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mlr-results-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;6: Multiple Linear Regression Results
+Table&nbsp;4: Multiple Linear Regression Results
 </figcaption>
 <div aria-describedby="tbl-mlr-results-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -969,7 +729,7 @@ Table&nbsp;6: Multiple Linear Regression Results
 <div id="tbl-model-fit" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-model-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;7: Model Fit Results
+Table&nbsp;5: Model Fit Results
 </figcaption>
 <div aria-describedby="tbl-model-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1047,6 +807,10 @@ Figure&nbsp;3: Regression Coefficients
 </div>
 </div>
 </div>
+</section>
+<section id="model-diagnostics" class="level2">
+<h2 class="anchored" data-anchor-id="model-diagnostics">Model Diagnostics</h2>
+<p>Model diagnostics were evaluated for model assumptions. Further visual inspections of the model diagnostic plots of the full regression model. The diagnostic plots revealed several assumption violations, suggesting heteroscedasticity, high leverage, and satisfying the normality requirement. These findings suggest that the full regression model does not fully satisfy the assumptions of ordinary least squares regression.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1066,10 +830,28 @@ Figure&nbsp;3: Regression Coefficients
 </div>
 </div>
 <div class="cell">
+<div class="cell-output-display">
+<div id="fig-full-model-diagnostics" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-full-model-diagnostics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="index_files/figure-html/fig-full-model-diagnostics-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;4: Full Regression Model Diagnostics"><img src="index_files/figure-html/fig-full-model-diagnostics-1.png" class="img-fluid figure-img" width="672"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-full-model-diagnostics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Full Regression Model Diagnostics
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="nonlinear-regression-modeling" class="level2">
+<h2 class="anchored" data-anchor-id="nonlinear-regression-modeling">Nonlinear Regression Modeling</h2>
+<p>The nonlinear regression model revealed a significant quadratic relationship between student debt and median earnings (p = 0.003), highlighting diminishing returns. However, the model slightly improved in Adjusted <span class="math inline">\(R^2\)</span> value (0.390), compared to the full linear regression model (0.0387). This suggests the limited additional explanatory power.</p>
+<div class="cell">
 <div id="tbl-mlr-nonlinear" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mlr-nonlinear-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;8: Model Results
+Table&nbsp;6: Model Results
 </figcaption>
 <div aria-describedby="tbl-mlr-nonlinear-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1184,24 +966,10 @@ Table&nbsp;8: Model Results
 </div>
 </div>
 <div class="cell">
-<div class="cell-output-display">
-<div id="fig-full-model-diagnostics" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-full-model-diagnostics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="index_files/figure-html/fig-full-model-diagnostics-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;4: Full Regression Model Diagnostics"><img src="index_files/figure-html/fig-full-model-diagnostics-1.png" class="img-fluid figure-img" width="672"></a>
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-full-model-diagnostics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: Full Regression Model Diagnostics
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="cell">
 <div id="tbl-comparison-model-fit" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-comparison-model-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;9: Linear vs Nonlinear Results Model Fit
+Table&nbsp;7: Linear vs Nonlinear Results Model Fit
 </figcaption>
 <div aria-describedby="tbl-comparison-model-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1243,11 +1011,15 @@ Figure&nbsp;5: Nonlinear Relationship Between Student Debt and Median Earnings
 </div>
 </div>
 </div>
+</section>
+<section id="postestimation" class="level2">
+<h2 class="anchored" data-anchor-id="postestimation">Postestimation</h2>
+<p>The post estimation analysis predicted two hypothetical institutions with polarizing characteristics: $54,557.38 (SE = $1019.00) for the lower-performing institution and $75,230.03 ($783.56)for the higher performing institution, representing the difference of $20,672.65. These findings highlight the relationship between institutional characteristics and predicted median post secondary earnings.</p>
 <div class="cell">
 <div id="tbl-postestimation" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-postestimation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;10: Postestimation Predicted Earnings for Hypothetical Institutions
+Table&nbsp;8: Postestimation Predicted Earnings for Hypothetical Institutions
 </figcaption>
 <div aria-describedby="tbl-postestimation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1278,6 +1050,19 @@ Table&nbsp;10: Postestimation Predicted Earnings for Hypothetical Institutions
 </figure>
 </div>
 </div>
+</section>
+</section>
+<section id="discussion" class="level1">
+<h1>Discussion</h1>
+<p>The findings highlight the importance of institutional and socioeconomic characteristics in analyzing the institutional performance with median earnings as the outcome variable. Accessing higher education continues to play a valuable role in securing economic and social mobility security, as well as career opportunities [<span class="citation" data-cites="HansonMelanie2026">@HansonMelanie2026</span>;Haveman2006;<span class="citation" data-cites="Yigiter2025">@Yigiter2025</span>]. Our findings suggest that institutional financial and socioeconomic characteristics are significantly associated with median earnings. In particular, institutions with higher rates of Pell Grant recipients were associated with lower median earnings, highlighting persistent socioeconomic barriers surrounding the access to resources, information, and opportunities. Additionally, retention rates are another important predictor of higher median earnings (p = 0.001), representing an increase of $117 for each additional one-point percentage increase in retention rates, holding other variables constant significant relationship between retention rates and median earnings underscores the need to design institutional policies that support students in preserving college.</p>
+<p>The average graduation rate among U.S. bachelor’s-degree-granting institutions was 55.2%, which is significantly below the previous rate of 60%, suggesting that there are more challenges in completing degrees in the recent years. Lower graduation rates may indicate significant barriers in accessing higher education in the recent years. Although graduation rates were significantly associated with median earnings in the institutional model, however, graduation rates were no longer statistically significant in the full regression model after controlling for financial and demographic characteristics. One of the possible factors that could explain the lack of significance of graduation rates is the lack of support and community in completing degrees. <span class="citation" data-cites="LynchLynch1998">@LynchLynch1998</span> emphasized the importance of diversity on campus with supporting students’ academic achievement. Similarly, the two-samples t-test found no significant results between private and public institutions in completing a degree. The lack of significance suggests that more students and families are prioritizing the cost of attendance when picking colleges, highlighting the need of college affordability policies.</p>
+<p>Moreover, our nonlinear model further advocate the need for college affordability policies. The model reveals the significant quadratic relationship between student debt and median earnings (p = 0.003), suggesting diminishing returns as median student debt increases. Nevertheless, the explanatory power (<span class="math inline">\(R^2\)</span> = 0.390) of the model represent the modest improvement from the linear model (<span class="math inline">\(R^2\)</span> = 0.387). This finding suggests that potential financial returns should be computed, alongside with student debt, when evaluating higher education institutions.</p>
+<p>The full regression model’s explanatory power (<span class="math inline">\(R^2\)</span>), the strongest explanatory, suggests that combining financial, institutional, and demographic characteristics help to create a comprehensive understanding of median postsecondary earnings. This can be further supported by the postestimation model, which revealed a predicted difference of $20,673 in median earnings when evaluating two hypothetical institutions with different characteristics. A modest difference like this one can support the need of evaluating multiple institutional factors when assessing student outcomes. For policymakers and higher education administrators, the findings underscore the gaps in existing policies and the critical importance of including socioeconomic and institutional resources when designing policies that promote educational equity and economic mobility.</p>
+<p>Our findings have implications for higher education policy and institutional decision-making. A thorough evaluation of the institutional performance must expand beyond merely analyzing on graduation rates or institutional types. Ultimately, relying on the College Scorecard data can support evidence-based policies that support accountability, equal opportunities, and economic mobility.</p>
+</section>
+<section id="limitations-and-future-directions" class="level1">
+<h1>Limitations and Future Directions</h1>
+<p>The study has several limitations that can impact the robustness of statistical inference. First, missing data reduced the analytic dataset from 1,946 to 1,585 institutions. Our statistical analyses relied on institutional-level data, overlooking individual student outcomes. The reliability of statistical inference may be influenced due to heteroscedasticity, non-normal residuals, and potentially influential observations. Furthermore, the analysis relied on a single cross-sectional dataset, excluding any time-related changes in institutional characteristics and student outcomes. Future research should incorporate longitudinal data and include more academic-related observations, such as tutoring, faculty’s credentials, and career-related resources availability.</p>
 
 
 </section>

@@ -1,10 +1,10 @@
 ---
-title: "What Institutional Characteristics Predict Student Outcomes at U.S. Bachelor's Degree Granting Institutions?" 
-date: "2026-12-17" 
-image: /projects/college-scorecard/index_files/figure-html/fig-earnings-dist-1.png 
-description: "An analysis of the College Scorecard dataset to identify institutional characteristics that predict student outcomes, including graduation rates and median earnings five years after graduation." 
-execute: 
-  echo: false 
+title: "What Institutional Characteristics Influence Graduation Rates in New York State?"
+date: "2026-12-17"
+image: "images/graduation-rates.png"
+description: "An analysis of institutional characteristics that influence graduation rates in New York State."
+execute:
+  echo: false
 ---
 
 ```{r}
