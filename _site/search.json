@@ -39,7 +39,7 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\nWhat Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?\n\n\n\nStatistical Analysis\n\nR Programming\n\nPublic Policy\n\n\n\nThis project utilizes statistical methods to analyze the U.S. Department of Education’s College Scorecard dataset, examining institutional characteristics that predict…\n\n\n\nDec 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.\n\n\n\nEducation\n\nR Programming\n\nPublic Policy\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEnergy Burden in Monroe County, NY\n\n\n\nStatistical Analysis\n\nR Programming\n\nPublic Policy\n\n\n\nAn analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nText Analysis: CNN vs Wolf of Wall Street.\n\n\n\nText Analysis\n\nR Programming\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "A selection of my research, data, and community projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\nWhat Institutional Characteristics Predict Student Outcomes at U.S. Bachelor’s Degree Granting Institutions?\n\n\n\nStatistical Analysis\n\nR Programming\n\nPublic Policy\n\n\n\nThis project utilizes statistical methods to analyze the U.S. Department of Education’s College Scorecard dataset, examining institutional characteristics that predict…\n\n\n\nDec 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEducation Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.\n\n\n\nEducation\n\nR Programming\n\nPublic Policy\n\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nEnergy Burden in Monroe County, NY\n\n\n\nStatistical Analysis\n\nR Programming\n\nPublic Policy\n\n\n\nAn analysis of energy costs, housing, and demographic patterns across census tracts in Monroe County, New York, using the 2022 LEAD dataset.\n\n\n\nDec 1, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "projects/ED_POLICY_ANALYZER/index.html",
@@ -61,13 +61,6 @@
     "title": "Education Policy Analyzer Tool: Analyzing the Impact of Educational Policies using a Weighted Decision Model.",
     "section": "Source Code",
     "text": "Source Code\nView the project repository on GitHub"
-  },
-  {
-    "objectID": "projects/text-analysis/index.html",
-    "href": "projects/text-analysis/index.html",
-    "title": "Text Analysis: CNN vs Wolf of Wall Street.",
-    "section": "",
-    "text": "This group project focuses on analyzing the text of two different accounts on X, formerly known as Twitter; the scope of this analysis to compare the tweet sentiment and content of CNN and the Wolf of Wall Street. Methods include natural language processing (NLP) techinques, sentiment analysis, and topic modeling to identify key themes and differences in the communication styles of the two accounts.\nMethods utilized in this analysis include: - Latent Dirichlet Allocation (LDA) - Sentiment Analysis using the AFINN lexicon - Text Preprocessing and Cleaning was done on RStudio - All visualizations were produced using Tableau\nMy role in this project was to conduct the sentiment anlaysis and topic modeling, including data preprocessing and cleaning. R Script for this project can be found in the GitHub Repository.\nSignificant themes and differences in the communication styles of the two accounts were identified through the analysis.\n\nUsing LDA, we identified the top frequently used words; these were clustered into four groups for both accounts.\n\n\n\n\nLDA Results Summarized into a Table\n\n\nWhen comparing both accounts’ word choices, CNN focused more on sharing current events updates and politicial events, including the President Trump, which has been classifed as a positive word when analyzing the sentiment of the tweets. In contrast, the Wolf of Wall Street account focused more on financial and business-related topics, including stock market updates and investment advice.\n\n\n\nWord Cloud of Both Accounts, organized by sentiment\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "publication/index.html",
