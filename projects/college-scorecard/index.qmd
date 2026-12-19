@@ -5,7 +5,8 @@ format:
   html:
     toc: true
     toc-location: right
-
+description: "This project utilizes statistical methods to analyze the U.S. Department of Education's College Scorecard dataset, examining institutional characteristics that predict student outcomes at bachelor's degree granting institutions."
+categories: [Statistical Analysis, R Programming, Public Policy]
 execute:
   echo: false
   warning: false
