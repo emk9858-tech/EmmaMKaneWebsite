@@ -139,10 +139,7 @@ R, RStudio, tidyverse, ggplot2, broom
 
 ##### *Methods*:
  Data Cleaning, Descriptive Statistics, Hypothesis Testing, Multiple Linear Regression, Nonlinear Regression, Model Diagnostics
-
-
-# Key Findings 
-
+ 
 ## Key Findings
 
 :::: {.grid}
