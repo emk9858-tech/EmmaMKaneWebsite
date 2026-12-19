@@ -37,22 +37,18 @@ bachelors <- scorecard %>%
 
 # Clean variables
 scorecard_clean <- bachelors %>%
-  select(
+  transmute(
     UNITID,
     name = INSTNM,
-
     med_earnings = as.numeric(MD_EARN_WNE_5YR),
     graduation_rate = as.numeric(C150_4),
     retention_rate = as.numeric(RET_FT4),
-
     debt = as.numeric(DEBT_MDN),
     cost = as.numeric(COSTT4_A),
     pell_rate = as.numeric(PCTPELL_DCS),
-
     enrollment_size = as.numeric(UGDS),
-
     institution_type = factor(
-      institution_type,
+      CONTROL,
       levels = c(1, 2, 3),
       labels = c(
         "Public",
@@ -60,6 +56,9 @@ scorecard_clean <- bachelors %>%
         "Private For-Profit"
       )
     ),
+    black_share = as.numeric(UGDS_BLACK),
+    hispanic_share = as.numeric(UGDS_HISP)
+  )
 
 scorecard_clean <- scorecard_clean %>%
   mutate(
@@ -197,7 +196,7 @@ predict_data <- tibble(
 )
 
 predictions <- predict(
-  mlr_results,
+  full_model,
   newdata = predict_data,
   se.fit = TRUE
 )
@@ -222,7 +221,7 @@ Higher education plays an important role in expanding career opportunities and s
 
 This project examines how institutional, financial, and demographic characteristics are associated with median earnings five years after graduation among U.S. bachelor's-degree-granting institutions.
 
-Using data from the U.S. Department of Education's College Scorecard, I analyzed **`{r} comma(final_n)` institutions** through descriptive statistics, hypothesis testing, multiple linear regression, nonlinear regression, and postestimation predictions.
+Using data from the U.S. Department of Education's College Scorecard, I analyzed **`r comma(final_n)` institutions** through descriptive statistics, hypothesis testing, multiple linear regression, nonlinear regression, and postestimation predictions.
 
 The findings highlight the importance of examining multiple institutional characteristics when evaluating postsecondary earnings.
 
@@ -234,7 +233,7 @@ The findings highlight the importance of examining multiple institutional charac
 ::: {.card .summary-card}
 ::: {.card-body}
 
-### `{r} comma(final_n)`
+### `r comma(final_n)`
 
 **Institutions Analyzed**
 
@@ -248,7 +247,7 @@ U.S. bachelor's-degree-granting institutions
 ::: {.card .summary-card}
 ::: {.card-body}
 
-### `{r} pct(summary_stats$avg_grad_rate)`
+### `r pct(summary_stats$avg_grad_rate)`
 
 **Average Graduation Rate**
 
@@ -262,7 +261,7 @@ Compared with a 60% benchmark
 ::: {.card .summary-card}
 ::: {.card-body}
 
-### `{r} money(summary_stats$avg_earnings)`
+### `r money(summary_stats$avg_earnings)`
 
 **Average Institutional Median Earnings**
 
@@ -276,7 +275,7 @@ Five years after graduation
 ::: {.card .summary-card}
 ::: {.card-body}
 
-### `{r} pct(full_r2)`
+### `r pct(full_r2)`
 
 **Variation Explained**
 
@@ -308,9 +307,9 @@ The analytical sample was restricted to bachelor's-degree-granting institutions.
 
 ## Data Preparation
 
-The initial sample contained **`{r} comma(initial_n)` institutions**.
+The initial sample contained **`r comma(initial_n)` institutions**.
 
-After excluding observations with missing values, the final analytical sample included **`{r} comma(final_n)` institutions**, representing **`{r} comma(excluded_n)` excluded observations**.
+After excluding observations with missing values, the final analytical sample included **`r comma(final_n)` institutions**, representing **`r comma(excluded_n)` excluded observations**.
 
 Data preparation included selecting relevant variables, converting variables into appropriate formats, recoding institutional control, and removing incomplete observations.
 
@@ -333,7 +332,7 @@ Data preparation included selecting relevant variables, converting variables int
 
 ## Distribution of Postsecondary Earnings
 
-The average institutional median earnings five years after graduation was **`{r} money(summary_stats$avg_earnings)`**.
+The average institutional median earnings five years after graduation was **`r money(summary_stats$avg_earnings)`**.
 
 The following histogram illustrates the distribution of institutional median earnings across the analytical sample.
 
@@ -366,9 +365,9 @@ ggplot(
 
 A one-sample t-test examined whether the average institutional graduation rate differed from the selected 60% benchmark.
 
-The sample mean was **`{r} pct(summary_stats$avg_grad_rate)`**.
+The sample mean was **`r pct(summary_stats$avg_grad_rate)`**.
 
-The test produced a t-statistic of **`{r} round(unname(grad_ttest$statistic), 2)`** and a p-value of **`{r} format.pval(grad_ttest$p.value, digits = 3, eps = 0.001)`**.
+The test produced a t-statistic of **`r round(unname(grad_ttest$statistic), 2)`** and a p-value of **`r format.pval(grad_ttest$p.value, digits = 3, eps = 0.001)`**.
 
 The results indicate that the average graduation rate was significantly below the comparison benchmark.
 
@@ -416,7 +415,7 @@ ggplot(
 
 For hypothesis testing, private nonprofit and private for-profit institutions were combined into one private category.
 
-The one-sided t-test produced a p-value of **`{r} format.pval(private_public_ttest$p.value, digits = 3, eps = 0.001)`**.
+The one-sided t-test produced a p-value of **`r format.pval(private_public_ttest$p.value, digits = 3, eps = 0.001)`**.
 
 The results did not provide statistically significant evidence that private institutions had higher institutional median earnings than public institutions.
 
@@ -429,7 +428,7 @@ Four regression specifications were estimated:
 3. Demographic model
 4. Full model
 
-The full regression model explained approximately **`{r} pct(full_r2)` of the variation** in institutional median earnings, with an adjusted R² of **`{r} round(full_adj_r2, 3)`**.
+The full regression model explained approximately **`r pct(full_r2)` of the variation** in institutional median earnings, with an adjusted R² of **`r round(full_adj_r2, 3)`**.
 
 ### Model Comparison
 
@@ -505,9 +504,9 @@ Because predictors are measured in different units, coefficient magnitudes shoul
 
 A polynomial regression model was estimated to investigate whether median student debt had a nonlinear association with institutional median earnings.
 
-The quadratic term had a p-value of **`{r} format.pval(quadratic_p, digits = 3, eps = 0.001)`**.
+The quadratic term had a p-value of **`r format.pval(quadratic_p, digits = 3, eps = 0.001)`**.
 
-The nonlinear model achieved an adjusted R² of **`{r} round(nonlinear_adj_r2, 3)`**, compared with **`{r} round(full_adj_r2, 3)`** for the full linear model.
+The nonlinear model achieved an adjusted R² of **`r round(nonlinear_adj_r2, 3)`**, compared with **`r round(full_adj_r2, 3)`** for the full linear model.
 
 Although the quadratic term was statistically significant, the improvement in explanatory power was modest.
 
@@ -600,7 +599,7 @@ postest_tbl %>%
   kable()
 ```
 
-The difference in predicted median earnings between the two scenarios was approximately **`{r} money(prediction_difference)`**.
+The difference in predicted median earnings between the two scenarios was approximately **`r money(prediction_difference)`**.
 
 Because several institutional characteristics differ simultaneously, this difference cannot be attributed to any single predictor.
 ``` 
