@@ -327,7 +327,7 @@ Data preparation included selecting relevant variables, converting variables int
 - Regression diagnostics
 - Model comparison
 - Postestimation prediction
-``` 
+
 # Results
 
 ## Distribution of Postsecondary Earnings
@@ -602,5 +602,4 @@ postest_tbl %>%
 The difference in predicted median earnings between the two scenarios was approximately **`r money(prediction_difference)`**.
 
 Because several institutional characteristics differ simultaneously, this difference cannot be attributed to any single predictor.
-``` 
 
