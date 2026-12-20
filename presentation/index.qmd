@@ -5,7 +5,7 @@ page-layout: full
 
 My contributions to research, teaching, and community work.
 
-## Selected Presentations
+## University Presentations
 
 - **Kane, E.,** Kang, E. " Early Hearing Detection and Intervention Program Policy Analysis: Expanding Beyond the Medical Perspective." NTID Student Research Fair, Rochester, NY. April 2026. [View PDF](EHDI_Policy_Analysis.pdf)
 
